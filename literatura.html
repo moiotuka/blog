@@ -55,16 +55,24 @@
 
     .columns {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 700px);
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-areas: "decoracio text";
       gap: 24px;
       align-items: start;
-      max-width: none;
       width: 100%;
       margin: 0 auto;
     }
-
+    .decoracio {
+      grid-area: decoracio;
+      padding: 19px;
+      text-align: left;
+      margin-top: 20px;
+    }
+    .text {
+      grid-area: text;
+    }
     .text,
-    .images {
+    .decoracio {
       min-width: 0;
     }
 
@@ -90,7 +98,7 @@
       color: white;
     }
 
-    /* ASCII Layout Styles */
+
     .ascii-wrapper {
       display: flex;
       align-items: flex-end;
@@ -131,15 +139,18 @@
       cursor: pointer;
     }
 
-    .images img {
+    .decoracio img {
       display: block;
       width: 100%;
       height: auto;
+      max-width: 100%;
+      max-height: calc(100vh - 120px);
+      object-fit: contain;
     }
 
     .images figure {
       margin: 0 0 16px;
-      text-align: center;
+      text-align: left;
       font-size: small;
     }
 
@@ -153,7 +164,10 @@
 
     @media (max-width: 900px) {
       .columns {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+          "decoracio"
+          "text";
       }
     }
 
@@ -190,8 +204,19 @@
   </nav>
 
   <main class="columns">
-    <div class="text">
-      <h1>Secció en construcció! Paciència senyors meus!</h1>
-    </div>
+    <section class="text">
+        <div class="text">
+         <h1>Secció en construcció! Paciència senyors meus!</h1>
+
+
+        </div>
+    </section>
+
+    <section class="decoracio">
+        <img src="images/perfil.jpeg" alt="perfil dibuix">
+             
+
+
+    </section>
   </main>
   </body>
