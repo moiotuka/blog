@@ -35,27 +35,96 @@
     h4{
         font-size:18px;
     }
-    #article1 {
+    h5{
+        font-size: 14px;
+    }
+    p3{
+        font-size: 14px;
+      
+
+    }
+    #subject1 {
       background-color: #f3f2b688;
       font-family:Verdana, Geneva, Tahoma, sans-serif;
       padding: 19px;
+      margin-bottom: 30px;
     }
 
-    #article2 {
+    #subject2 {
         background-color: #f3f2b688;
       font-family:Verdana, Geneva, Tahoma, sans-serif;
       padding: 19px;
+      margin-bottom: 30px;
     }
 
-    #article3 {
+    #subject3 {
         background-color: #f3f2b688;
       font-family:Verdana, Geneva, Tahoma, sans-serif;
       padding: 19px;
+      margin-bottom: 30px;  
+    }
+    
+    #subject4 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+    
+    #subject5 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+    
+    #subject6 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+    
+    #subject7 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+     #subject8 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+     #subject9 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+     #subject10 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+     #subject11 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
+    }
+     #subject12 {
+        background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;  
     }
 
     .columns {
       display: grid;
-      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-columns: minmax(0, 17fr) minmax(0, 33fr);
       grid-template-areas: "decoracio text";
       gap: 24px;
       align-items: start;
@@ -70,6 +139,10 @@
     }
     .text {
       grid-area: text;
+    }
+    .text img {
+      max-width: 400px;
+      height: auto;
     }
     .text,
     .decoracio {
@@ -98,30 +171,6 @@
       color: white;
     }
 
-
-    .ascii-wrapper {
-      display: flex;
-      align-items: flex-end;
-      gap: 20px;
-      margin-bottom: 10px;
-    }
-
-    .ascii-art {
-      overflow-x: auto;
-      text-align: left;
-      font-size: 12px;
-      margin: 0;
-    }
-
-    .ascii-small {
-      font-size: 8px;
-      text-align: right;
-    }
-    
-    .ascii-small2 {
-      font-size: 8px;
-      text-align: left;
-    }
 
     .dropdown-container {
       display: flex;
@@ -157,6 +206,27 @@
     .images figcaption {
       margin-top: 8px;
     }
+    .decoracio-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 150px);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .decoracio-copy {
+      min-width: 0;
+    }
+
+    .mosaic {
+      display: grid;
+      gap: 10px;
+      max-width: 150px;
+      margin: 20px auto 0;
+    }
+
+    .mosaic img {
+      max-height: none;
+    }
 
     .star-line {
       font-size: 20px;
@@ -171,7 +241,7 @@
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 500px) {
       body {
         padding: 16px;
       }
@@ -205,18 +275,355 @@
 
   <main class="columns">
     <section class="text">
-        <div class="text">
-         <h1>Secció en construcció! Paciència senyors meus!</h1>
+        <div class="dropdown-container">
+          <select class="jump-menu" onchange="location = this.value;">
+            <option value="">Jump to article</option>
+            <option value="#subject1">(esp) Marzo de 2023</option> 
+            <option value="#subject2">(esp) A.R.</option>
+            <option value="#subject3">(esp) El Día Que Se Mueran Todos</option>
+            <option value="#subject4">(esp) 27 Hombres</option>
+            <option value="#subject5">(cat) La Collita</option>
+            <option value="#subject6">(cat) Morir De Peu</option>
+            <option value="#subject7">(esp) La Sombra de la Habitación (1/2)</option>
+            <option value="#subject8">(eng) A Morning Sea (2/2)</option>
+         </select>
+        </div>
 
+        <div class="text">
+         <h2><em>Escrits i parides vàries</em></h2>
+        <div id="subject1"> <id=subject1></subject1>
+          <h4>Marzo de 2023</h4>
+          <p><em>Todos los días<br><br>
+te miro a los ojos<br><br>
+y veo esos hilitos de sangre colgando<br><br>
+de mis manos, a tu médula<br><br>
+<br><br><br>
+Suspiro y no se mueven<br><br>
+los cables carmesí,<br><br>
+pero me acostumbré ya a ver morir cada día un par de pedazos.<br><br>
+<br><br><br>
+
+Por eso vuelvo<br><br>
+a donde había dejado siempre los pensamientos;<br><br>
+será cosa de los pecados, que se asoman siempre, <br><br>entre los renglones de mi lengua.<br><br>
+<br><br><br>
+
+Yo me pongo de pie<br><br>
+y miro aquí aquel amontonadero de agua negra<br><br>
+que cada vez se hace más espesa,<br><br>
+para acertar en la fe que merezco<br><br>
+la calma que me espera.</em></p>
 
         </div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+         <div id="subject2"> <id=subject2></id>
+          <h4>A.R.</h4>
+          <p>Cada día me calzo en un pie un calcetín estampado y uno distinto en el otro. 
+            Excepto el día después de comprarme mis calcetines favoritos, los de rayas horizontales azules, porque esos días <em>merece la pena</em>
+             llevar dos calcetines iguales.<br>
+Nunca empiezo a hacer las cosas cuando se me ocurren, si no cuando llevan tanto tiempo dándome vueltas en la cabeza que siento que me va a estallar
+ y voy a perder todo el progreso hecho, o más bien, el progreso <em>pensado</em>. Podría decir que normalmente las cosas me comen por dentro, pero en realidad
+  soy yo la que por dentro se come las cosas: las engullo a manotazos, mastico y digiero.
+<br><br>
+Mi signo de puntuación favorito es el puto y coma.
+<br><br>
+El día en que mi padrina, después de cocinar el almuerzo, puso una tapa de cristal caliente en el fregadero y encendió el grifo de agua fría,
+ no aprendí que el cristal se rompe al cambiar rápidamente de temperatura, me di cuenta de que mi padrina no es una persona muy lista.<br>
+Al despertarme me tomo un café acompañado de un cigarrillo en el balcón. Eso es ahora, puesto que antes no era así. Así que esa normalidad
+ es aparente, caduca; un espejismo. Veo a los caminantes pasar por la calle y me río de ellos. Doy gracias por el Sol, o me recuerdo a mí misma que
+  detrás de esas manchas de nubarrones sigue estando quien me vigila. Sigo pensando, igual que el sábado, que la gente no siente su presencia como la
+   siento yo. Para mí, es más real que los portugueses del 3º, que el autobús que me devuelve a casa.<br>
+Prefiero hablar en catalán, pero me gusta más escribir y leer en castellano. Detesto pensar en castellano. Disfruto enormemente de acentuar las palabras.<br>
+Siempre lio los cigarrillos con el filtro en la derecha. Con el tiempo me he autoproclamado una experta en la pinza. Me preocupa mi incapacidad por
+ comprender las metáforas que me presentan los textos, pero supongo que mi manera de leerlos acaba siendo aceptable. La forma siempre me ha preocupado 
+ más que el contenido. La forma crea la impresión que uno encaja.<br>
+Nunca he sido capaz de leer en casa. Lo hacía en movimiento o cuando el mundo aparente no me interesaba, que era continuamente.
+<br><br>
+Siento que mis pasiones no son mías.
+<br><br>
+Cuando me meto en la cama hundo la cabeza en la almohada por el lado derecho, cruzo las piernas por los tobillos y coloco los dedos de la mano izquierda
+encima de la palma de la mano derecha por encima de la coronilla.
+<br><br>
+Los doctores me han dicho que tengo problemas de atención.
+<br><br>
+<em>El año en que empecé a decir</em> florero <em>en vez de</em> tiesto<em>, un hombre al que apenas conocía estuvo a punto de matarme accidentalmente</em> es una frase que se me
+ pasa constantemente por la cabeza. La escuché por primera vez con dieciocho años, cuando la boca de mi profesora de Teoría de la Literatura marcaba las
+  sílabas que para siempre se me quedarían clavadas en la nuca. Nos habló de la literatura minimalista, de las omisiones, pero yo solo podía mirarla vacilante
+   después del texto que había leído, entero, ante el anfiteatro casi vacío de mesas de madera, demasiado pequeñas para el anacronismo que era allí un ordenador 
+   portátil. Me quedé atascada en lo que nunca más volvería a dejar mi cerebro.<br> Ese mismo día recorrí tres librerías hasta encontrar el 
+   volumen de las obras completas de la autora. No leí ni un capítulo hasta años más tarde.
+<br><br>
+Tengo la costumbre de documentar la mayoría de mi vida en formato papel. Ocasionalmente, vuelvo atormentada e ilusionada a repasar las páginas de colecciones
+ antiguas, siempre buscando un <em>magnum opus</em> en un pasado que solo existe en mis expectativas. Me preocupa el largo de los textos, como si más cantidad indicara
+  más calidad. Dudo constantemente de mis habilidades, mientras que actúo de manera excesivamente confiada en ellas.
+<br><br>
+Antes tendía a odiar a cualquier persona con la que me encontraba. Me concentraba en las discrepancias o rasgos odiosos de esa masa de carne que no entendía.
+ La mayoría de la gente no me parecía <em>de valor</em>. Me doy cuenta de lo mucho que quiero a la gente. Generalmente, no su persona en sí, ni la relación que 
+ mantiene conmigo, pero su papel en el mundo, sus causas y efectos, sus capacidades y todo lo que tiene de distinto a mí. Ciertas personas están 
+ iluminadas por dentro, aunque actualmente solo he conocido a ocho.
+<br><br>
+Tengo miedo de que mis compañeros lleguen a la conclusión de que no estuve muy socializada de niña. Yo misma me pregunto si es cierto o no.
+<br><br>
+Siempre que me ducho me enjabono el cuerpo dos veces. Pero eso es ahora.<br> La postura más cómoda que puedo adoptar de pie es con las rodillas 
+giradas hacia dentro, tocándose de cara la una con la otra, con los tobillos cruzados y los pies mirando en dirección contraria. Todo me recuerda a <em>la
+ eterna dualidad vital</em>. Cada vez que digo esa frase en voz alta siento la conmoción de saber que la otra persona no sabe qué estoy citando.
+<br><br>
+Siempre lavo el arroz tres veces. Jamás he viajado en un transatlántico.
+<br><br>
+Lo mejor que he escrito es el poema de marzo de 2023. Lo mejor que he escrito es <em>27 hombres</em>. Lo mejor que he escrito es el examen final de Literatura
+ de mi primer año universitario. Lo mejor que he escrito no lo he escrito.
+<br><br>
+Si en una ocasión llevo, por ejemplo, un calcetín estampado de pingüinos en el pie derecho y otro de rayas en el pie izquierdo, al día siguiente <em>debo</em>
+ alternar el patrón de pie izquierdo a pie derecho. Cuando la ansiedad me domina me clavo las uñas contra las palmas de la mano cerrando el puño, hasta
+  que se me quedan las marcas de media luna un día entero enterradas en la piel.
+Ahora ya no me muerdo las uñas.
+<br><br>
+No puedo sentir cercanía con alguien sin que la espada que guardo dentro del cuerpo me apuñale el vientre, dolor punzante que casi me distrae de todo
+ el asco que siento en la cabeza. ¿Asco de qué?
+No puedo tirar a la basura las cajetillas de tabaco.
+
+<br><br>
+	  ㅤㅤ -Deberías estar haciendo algo mejor con tu vida. Estás aquí, rodeada de gente ignorante que no sabe hacer nada y tú <br> ㅤㅤ tienes la capacidad
+     de hacer lo que quieras. Deberías escribir un libro.
+<br><br>
+	  ㅤㅤ -Si lo haces, no voy a perdonarte nunca. Me vas a arruinar la vida.
+
+<br><br>
+Utilizo en exceso los términos <em>siempre</em> y <em>nunca</em>, aunque la mayoría de veces no es metafórico.
+Siempre busco creer lo mejor de las personas. Siempre digo exactamente lo que quería decir.
+<br><br>
+Tengo la creencia de que tu mayor miedo no puede ser algo que suceda, debe ser algo hipotético que te haga serpentear los peligros que indican
+ la posibilidad de tal cosa, así que mi mayor miedo no es que no me comprendan.
+<br><br>
+No puedo acabar este texto.<br><br></p>
+<p3>05/03/2026
+</p3>
+      
+
+
+          </div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+        <div id="subject3"> <id=subject3></id>
+          <p><h4>El Día Que Se Mueran Todos</h4>
+          Hoy he pensado en qué voy a hacer cuando se mueran todos. <br><br>
+
+Primero, claro, los que procede. La goma arábiga que nos sujeta a todos juntos.<br>
+Pero me acuerdo de como sonríen. De los gestos.<br><br>
+Volviendo por la carretera he visto los manchurrones en el cielo torneándose entre tonos. El equipo de
+música del coche sonaba de mala manera, desnivelando las canciones y las pistas. Un coche nos ha
+adelantado por la derecha y he visto postes inclinados delineando caminos por los prados, una cinta
+rallada de rojo y blanco como máxima precaución. <br>Un caballo blanco sostenido en un salido de la
+montaña entre túneles.<br><br>
+Mi padre me agarra de los hombros por detrás cuando estoy sentada en la mesa. <br>Un par de palmadas,
+coloco las manos encima de sus dedos. Me regañan por no ponerme crema de Sol. Durante la comida
+todos nos quejamos de estar muy llenos, escucho a alguien decir:<br><br>
+ㅤㅤ-Ya le dije a mamá la primera vez que vino a casa. Una en el instituto ya ve como otra es, y ya la
+advertí. La culpa es de él pero la mala víbora es ella.<br><br>
+Nos largamos después del café. Siempre aprovecho las comidas multitudinarias y que no pago yo para
+pedir uno con licor. He trasladado anécdotas y chistes a mi abuela, que no oye nada.<br> Se ríe para
+después pasar veinte segundos sin verle la gracia o importancia hasta que algo hace un “clic” y todo le
+encaja y se ríe y se ríe y me dice niña.<br><br>
+ㅤㅤ-Le regaló un libro de santas. Estaba Santa Helena, Santa María y Santa Cecilia pero en ningún
+lado Santa Antonia. ¿Te crees?<br>
+ㅤㅤ-¿Cómo no va a estar?<br>
+ㅤㅤ-¿Cómo no vas a estar?<br><br>
+En el balcón fumando, encima de la silla de plástico mandarina que me ocupa todas las mañanas, se va
+yendo la última luz. La mano en el corazón cuando pienso en mi buen hermano, que me acompañará
+cuando sea vieja y decrépita y cansada, y seremos viejos y decrépitos y cansados juntos. Dos vidas
+paralelas como un tenedor.<br><br>
+Y me acordaré de todas esas manos y esas risas y gestos y preferencias entre corvina o entrecot.<br><br>
+          </p> <p3>23/03/2026</p3></div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+      <div id="subject4"> <id=subject4></id>
+       <p> <h4>27 Hombres</h4>
+
+Por la Colina subían.<br> Con pasos lentos, todos se dirigían a la cima; quince hombres, doce mujeres; veintisiete en total. Desde direcciones distintas, todos habían visto la señal de humo.<br><br>
+Quietos ya, a una distancia prudencial, procedieron al juicio. El hombre que vivía cerca de la parte más ondeante del río norte era el único que no había subido solo, agarrado por las cuerdas que le sujetaban las manos, por el que dominaba el valle de la serralada oeste.<br><br>
+De un empujón, cayó prisionero en el centro del circulito que formaban las cabezas de los últimos hombres.<br>
+Vestidos con trapos, rasguñados y mugrientos, todos miraban al pobre infeliz que había osado romper un Acuerdo.
+Con el alba se contaban ya dos días de la señal de humo, siguiendo la tradición, para que todos pudiesen llegar a la Colina desde su aislado agujero.<br><br>
+ㅤㅤ-Llegó a mi cabaña hace seis noches, pidiendo comida. <br><br>
+Todos asintieron taciturna y apesadumbradamente. Una mujer mayor, flaca y de pelo escaso, era la única que no miraba al injuriador; algunos pensaron más tarde que era su hijo.<br><br>
+Se ató al pecador al roble alto que coronaba la Colina, con el silencio propio de ese mundo vacío. Se procuró no apretarle demasiado las manos, para que no se pudriesen antes que su sangre se volviera barro, y pudiese lograr escapar.<br> Todos acordaron sin ninguna palabra que sus huesos los enterraría el hombre del valle de la serralada oeste.<br><br>
+Sin esperar demasiado, todos empezaron a moverse; empezando por la anciana, cada uno se marchó en la dirección por la que había llegado, en soledad; todos esperaban no tener que volver a encontrarse en la Colina.<br><br>  
+Los veintisiete hombres se separaron, mas ahora eran veintiséis.
+
+      </p></div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+      <div id="subject5"> <id=subject5></id>
+       <p> <h4>La Collita</h4>
+        Em passava algunes hores com en un aparador ple de trossos de gel. Les dates de caducitat<br> advertint l'espectador. <br> <br>
+Mil agulles se'm claven per la pell i em fan foradets per on em donen de beure suero.<br> Suero que porta olor de gent que m'estimo
+ i olor de gent que no m'estimo, olor de maria i olor de suat,<br> però només de la bona. <br> Olor de que a en Martí se li cremen les torrades. <br><br>
+
+<img src="images/lacosecha.jpg" alt="La Cosecha"> <br><p3><em>ㅤㅤㅤㅤㅤㅤㅤㅤㅤLa Cosecha, 2023</em></p3><br><br>
+ Tinc les olors a dins guardadetes dins els ossos del cap i dins la massa que guarden; 
+se m'amagen<br> i surten només els dilluns al matí quan la xurreria està tancada d'obrir per borratxos
+ tot el cap de setmana. <br>No em deixen deixar-los perque saben que si em deixessin no els deixaria,<br>
+  i així com a mínim els hi dec alguna cosa. <br><br>
+M'entra el neguit llaminer a les puntes dels dits; <br> estic farta de que l'aigua últimament no em
+ tregui la set i estic contenta de com dormo.
+      </p></div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+      <div id="subject6"> <id=subject6></id>
+        <p> <h4>Morir De Peu</h4>
+        <p>A vegades dubto d'on sóc.<br> Però fa dies que estic aprenguent<br> que tot ho sóc jo; <br><br>
+          estic a les coses que moc <br>sobre la taula del menjador,<br> als meus calaixos,<br>
+         a les meves sabates.<br><br> Sóc dins la gent que estimo,<br> i dins meu són ells;<br> 
+         miro cares que conec,<br> i veig riures o gestos on sóc viva.<br><br>
+
+          El dia que mori continuaré a la terra,<br> als dits,<br> a les pigues,<br> 
+          als nuvolets que passen per damunt casa meva,<br>
+          al fanal de davant el meu balcó, a les roques<br>
+          llepades per les ones de Llençà;<br><br> deixa'm, siusplau,<br><br> morir de peu,<br><br> com un arbre.<br><br>
+         Jo sóc part d'aquestes muntanyes,<br> i aquestes muntanyes són part de mi.<br><br>
+          <p3><em>Maig 2023</em></p3>
+
+
+        </p></div>
+
+  
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+    <div id="subject7"> <id=subject7></id>
+      <p><h4>La Sombra de la Habitación (1/2)</h4>
+
+Cuando camino por una ciudad de calles cuadriculadas, calor y ruido, me pongo a pensar en cómo será para unos ojos más extranjeros que los míos.<br>
+Si veo que el Sol baja en Via Icària, te veo las pupilas. Para mí las expectativas y lo no asegurado son tan reales como una memoria. Mi cerebro es incapaz de distinguir entre el peso de dos materias de ideas, encerradas en los huesos que contienen lo que soy.
+<br>La mejor manera en la que puedo agradecer la presencia de alguien es sujetar todos mis órganos con las palmas de las manos y dejar que los empape la luz. 
+Siempre agazapada sobre mis secretos, ahora no.<br> Ahora con la cuchilla en la mano esperando el momento de incidir en mi torso y derramar toda la sangre que
+ me ahoga el pecho.
+<br><br>
+Ocultos en la sombra de la habitación.
+<br><br>
+
+<em>La verdad es fuego y hablar la verdad es brillar y quemarse</em>. Pienso en la posibilidad de volver a encontrarme con una casa de ventanas de ladrillos y
+ puertas cerradas, pasillo angosto. Piedra fría. Igualmente me sujeto a la voluntad de creer que puede no ser así. Que mis inclinaciones me han traicionado antes pero ahora no será el caso.<br>
+Trato de no acordarme de que me quema la cara.<br><br>
+
+Entro al agua de la playa y me engullen los finísimos hilos de azul y blanco.<br>
+ Hundo la cabeza, cierro los ojos. Con prisas me lanzo hacia delante y me entrego a la masa infinita que me clava la mirada; el terror se apodera de mi. Lo fresco me cala la carne.<br> La salinidad hace que pese menos, que surja a la superficie con poco esfuerzo.
+Me comprometo al estado de descontrol que, como quien no quiere la cosa, ignoro ya como llegó a mi; las olas mecen a su merced todo lo que soy.<br><br>
+
+Tengo las uñas quebradas de tanto agarrarme a las piedras de una orilla que no ofrece ninguna amabilidad. La tierra abrasadora parece cálida desde aquí. <br><br>Ahora ya estoy en el agua.
+
+      </p> <p3>18/03/2026</p3></div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+    <div id="subject8"> <id=subject8></id>
+
+<p>
+      <p><h4>A Morning Sea (2/2)</h4>
+
+
+The foamy tops of the waves break against the crown of my head. The cold, massive blanket pins me in place.
+I watch through the thick, viscous layer that covers my eyes a million reflective scales dancing in the currents.
+<br>The feeling in my hands and feet is nowhere to be found. The blood that floods my veins turns cold as I insist on fighting with the forces that
+sway me up and down, to and fro. A thousand coloured corals shine at the bottom as, out of spite, strength exits my body.<br><br>
+The infinite black sea has been my cold home for what seems like a lifetime now. Not welcoming but indulgent.
+<br><br>
+I crawl on the shore, my weak hands smashing against the stone that keeps the water at bay, fighting against the numbing cold which tries
+to claim my body. I lay on my back.<br><br>I watch as the sky turns gold and grey, my eyelids succumbing to a deep sleep,
+when a smear of crimson creeps into my blue lips. My skin starts burning with a fresh light, as my deathly mind flashes the
+colours of infinite fish and curtains of sunlight quietly wail through the rifts of freezing water. No other thought in my mind,
+but the warm memory of how the sea holds me in its gaze.<br><br>
+I’ll get in the water again tomorrow.</p>
+      </p> <p3>29/05/2026</p3>
+
+</div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄ ━ ✩・*⊹ ࣪ ˖✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
     </section>
+
+
+
+
+
 
     <section class="decoracio">
         <img src="images/perfil.jpeg" alt="perfil dibuix">
-             
+        <div class="decoracio-layout">
+          <div class="decoracio-copy">
+            <h5><br><br><em>Si pogués ser algú <br><br>
+seria la meva habitació <br><br>
+la que amb quatre parets<br><br>
+em cobreix i dona calor<br><br> <br><br>
+
+</em>A room within a room<em><br><br>
+et deixaria al meu ventre<br><br>
+ni un múscul ni un tendrum<br><br>
+silenci, benestar per sempre</em></h5>
+          </div>
+          <div class="mosaic">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+      
+            <img src="images/estampa2.png" alt="estampa2">
+          
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
+            <img src="images/estampa.png" alt="estampa">
+            <img src="images/estampa2.png" alt="estampa2">
 
 
+
+
+          </div>
+        </div>
     </section>
   </main>
   </body>
+
+ 
+
