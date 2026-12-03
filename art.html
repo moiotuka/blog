@@ -123,12 +123,32 @@
         padding: 28px 16px;
       }
 
+      main > h1 {
+        font-size: 30px;
+      }
+
+      main > .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
       .gallery {
         gap: 10px;
       }
 
+      .additional-work {
+        width: calc(100vw - 20px);
+        margin-left: -6px;
+      }
+
       .additional-work .gallery {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      .additional-work .gallery img {
+        aspect-ratio: auto;
+        height: auto;
+        object-fit: contain;
       }
     }
     #lightbox {
@@ -302,7 +322,7 @@ nav {
         </figure>
         <figure>
           <img src="images/vinyeta7.jpeg" alt="Vinyeta 7">
-          <figcaption>Isn't somethin ephmeral </figcaption>
+          <figcaption>Isn't something ephmeral </figcaption>
         </figure>
         <figure>
           <img src="images/vinyeta8.jpeg" alt="Vinyeta 8">

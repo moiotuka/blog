@@ -167,8 +167,8 @@
 
     .columns {
       display: grid;
-      grid-template-columns: minmax(0, 17fr) minmax(0, 33fr);
-      grid-template-areas: "decoracio text";
+      grid-template-columns: minmax(0, 17fr) minmax(0, 150px) minmax(0, 33fr);
+      grid-template-areas: "decoracio mosaic text";
       gap: 24px;
       align-items: start;
       width: 100%;
@@ -249,26 +249,26 @@
     .images figcaption {
       margin-top: 8px;
     }
-    .decoracio-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 150px);
-      gap: 28px;
-      align-items: start;
-    }
-
     .decoracio-copy {
       min-width: 0;
     }
 
     .mosaic {
+      grid-area: mosaic;
       display: grid;
       gap: 10px;
+      width: 100%;
       max-width: 150px;
       margin: 20px auto 0;
+      min-width: 0;
     }
 
     .mosaic img {
+      display: block;
+      width: 100%;
+      height: auto;
       max-height: none;
+      object-fit: contain;
     }
 
     .star-line {
@@ -280,7 +280,8 @@
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
           "decoracio"
-          "text";
+          "text"
+          "mosaic";
       }
     }
 
@@ -296,6 +297,51 @@
       h2 {
         font-size: 20px;
       }
+
+      .columns {
+        grid-template-columns: minmax(0, 0.3fr) minmax(0, 1fr);
+        grid-template-areas:
+          "decoracio decoracio"
+          "mosaic text";
+        gap: 12px;
+      }
+
+      .decoracio > img:first-of-type {
+        width: 85%;
+        max-width: 85%;
+        margin-inline: auto;
+      }
+
+      .columns > .text {
+        font-size: 85%;
+      }
+
+      #subject6 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+      }
+
+      #subject6 .collita-caption {
+        display: block;
+        text-align: center;
+      }
+
+      .dropdown-container {
+        width: 220px;
+        max-width: 100%;
+      }
+
+      .jump-menu {
+        width: 100%;
+        padding: 8px 5px;
+      }
+
+      .mosaic {
+        max-width: none;
+        margin: 0;
+      }
+
       .ascii-wrapper {
         flex-direction: column;
         align-items: flex-start;
@@ -530,7 +576,7 @@ Los veintisiete hombres se separaron, mas ahora eran veintiséis.
 Mil agulles se'm claven per la pell i em fan foradets per on em donen de beure suero.<br> Suero que porta olor de gent que m'estimo
  i olor de gent que no m'estimo, olor de maria i olor de suat,<br> però només de la bona. <br> Olor de que a en Martí se li cremen les torrades. <br><br>
 
-<img src="images/lacosecha.jpg" alt="La Cosecha"> <br><p3><em>ㅤㅤㅤㅤㅤㅤㅤㅤㅤLa Cosecha, 2023</em></p3><br><br>
+<img src="images/lacosecha.jpg" alt="La Cosecha"> <br><p3 class="collita-caption"><em>La Cosecha, 2023</em></p3><br><br>
  Tinc les olors a dins guardadetes dins els ossos del cap i dins la massa que guarden; 
 se m'amagen<br> i surten només els dilluns al matí quan la xurreria està tancada d'obrir per borratxos
  tot el cap de setmana. <br>No em deixen deixar-los perque saben que si em deixessin no els deixaria,<br>
@@ -733,8 +779,7 @@ Me meto en la cama y te leo y te leo, pienso en escribirte me tumbo te escribo,<
 
     <section class="decoracio">
         <img src="images/perfil.jpeg" alt="perfil dibuix">
-        <div class="decoracio-layout">
-          <div class="decoracio-copy">
+        <div class="decoracio-copy">
             <h5><br><br><em>Si pogués ser algú <br><br>
 seria la meva habitació <br><br>
 la que amb quatre parets<br><br>
@@ -744,8 +789,10 @@ em cobreix i dona calor<br><br> <br><br>
 et deixaria al meu ventre<br><br>
 ni un múscul ni un tendrum<br><br>
 silenci, benestar per sempre</em></h5>
-          </div>
-          <div class="mosaic">
+        </div>
+    </section>
+
+    <div class="mosaic">
             <img src="images/estampa.png" alt="estampa">
             <img src="images/estampa2.png" alt="estampa2">
             <img src="images/estampa.png" alt="estampa">
@@ -824,10 +871,47 @@ silenci, benestar per sempre</em></h5>
             <img src="images/estampa2.png" alt="estampa2">
         
             
-          </div>
-        </div>
-    </section>
+    </div>
   </main>
+  <script>
+    const mobileMosaic = document.querySelector(".mosaic");
+    const articleColumn = document.querySelector(".columns > .text");
+    const lastArticle = articleColumn.querySelector("#subject13");
+    const mosaicImages = [...mobileMosaic.querySelectorAll("img")];
+    const mobileLayout = window.matchMedia("(max-width: 500px)");
+
+    function extendMosaicOnMobile() {
+      mobileMosaic.querySelectorAll(".mobile-mosaic-extra").forEach(image => image.remove());
+
+      if (!mobileLayout.matches || document.readyState !== "complete" || mosaicImages.length === 0) return;
+
+      let currentHeight = mobileMosaic.scrollHeight;
+      const targetHeight = lastArticle.getBoundingClientRect().bottom -
+        articleColumn.getBoundingClientRect().top;
+      let imageIndex = 0;
+
+      while (currentHeight < targetHeight) {
+        const clone = mosaicImages[imageIndex % mosaicImages.length].cloneNode();
+        clone.classList.add("mobile-mosaic-extra");
+        clone.alt = "";
+        clone.setAttribute("aria-hidden", "true");
+        mobileMosaic.append(clone);
+
+        const nextHeight = mobileMosaic.scrollHeight;
+        if (nextHeight > targetHeight) break;
+        if (nextHeight <= currentHeight) break;
+        currentHeight = nextHeight;
+        imageIndex += 1;
+      }
+    }
+
+    window.addEventListener("load", extendMosaicOnMobile);
+    let mosaicResizeTimer;
+    window.addEventListener("resize", () => {
+      window.clearTimeout(mosaicResizeTimer);
+      mosaicResizeTimer = window.setTimeout(extendMosaicOnMobile, 150);
+    });
+  </script>
   </body>
 
  
