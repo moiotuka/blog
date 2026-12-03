@@ -51,6 +51,10 @@
       gap: 18px;
     }
 
+    .gallery figure {
+      margin: 0;
+    }
+
     .gallery img {
       display: block;
       width: 100%;
@@ -59,6 +63,31 @@
       border-radius: 3px;
       background: #ddd;
       cursor: zoom-in;
+    }
+
+    .gallery figcaption {
+      margin-top: 8px;
+      margin: 8px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .additional-work {
+      width: calc(100vw - 160px);
+      margin-top: 40px;
+      margin-left: calc((100% - (100vw - 160px)) / 2);
+      padding-top: 28px;
+      border-top: 2px solid #52627a;
+    }
+
+    .additional-work h2 {
+      margin: 0 0 20px;
+      text-align: center;
+    }
+
+    .additional-work .gallery {
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+      gap: 12px;
     }
 
     #lightbox {
@@ -97,53 +126,82 @@
       .gallery {
         gap: 10px;
       }
+
+      .additional-work .gallery {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
     }
     #lightbox {
-  position: relative;
-  max-width: 90vw;
-  max-height: 90vh;
-  padding: 48px 56px;
-  border: none;
-  background: #222;
-}
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      max-width: 90vw;
+      max-height: 90vh;
+      padding: 48px 56px;
+      border: none;
+      background: #222;
+    }
 
-#lightbox img {
-  display: block;
-  max-width: 75vw;
-  max-height: 75vh;
-  width: auto;
-  height: auto;
-  margin: auto;
-}
+    #lightbox img {
+      display: block;
+      max-width: 75vw;
+      max-height: calc(75vh - 40px);
+      width: auto;
+      height: auto;
+      margin: auto;
+    }
 
-#closeLightbox,
-#previousImage,
-#nextImage {
-  position: absolute;
-  border: 0;
-  padding: 8px 12px;
-  background: white;
-  color: #222;
-  font-size: 1.5rem;
-  cursor: pointer;
-}
+    #lightboxCaption {
+      margin: 12px 0 0;
+      color: white;
+      text-align: center;
+    }
 
-#closeLightbox {
-  top: 8px;
-  right: 8px;
-}
+    #closeLightbox,
+    #previousImage,
+    #nextImage {
+      position: absolute;
+      border: 0;
+      padding: 8px 12px;
+      background: white;
+      color: #222;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
 
-#previousImage {
-  top: 50%;
-  left: 8px;
-  transform: translateY(-50%);
-}
+    #closeLightbox {
+      top: 8px;
+      right: 8px;
+    }
 
-#nextImage {
-  top: 50%;
-  right: 8px;
-  transform: translateY(-50%);
-} 
+    #previousImage {
+      top: 50%;
+      left: 8px;
+      transform: translateY(-50%);
+    }
+
+    #nextImage {
+      top: 50%;
+      right: 8px;
+      transform: translateY(-50%);
+    }
+
+    @media (max-width: 700px) {
+      #lightbox {
+        max-width: calc(100vw - 24px);
+        max-height: calc(100vh - 24px);
+        padding: 48px 40px 16px;
+      }
+
+      #lightbox img {
+        max-width: calc(100vw - 104px);
+        max-height: calc(65vh - 40px);
+      }
+
+      #lightboxCaption {
+        max-width: calc(100vw - 104px);
+      }
+    }
 nav {
 
     display: flex;
@@ -182,12 +240,68 @@ nav {
     <h1>Art</h1>
 
     <section class="gallery" aria-label="Picture gallery">
-      <img src="images/perfil.jpeg" alt="old profile picture">
-      <img src="images/igmar.jpeg" alt="Igmar Bergman portrait 2026">
-      <img src="images/tonterog.jpeg" alt="Primer tonter mai creat">
-      <img src="images/tinta.jpeg" alt="circa 2025">
-      <img src="images/tobeposted.png" alt="Artwork to be posted">
-      <img src="images/tobeposted.png" alt="Artwork to be posted">
+      <figure>
+        <img src="images/perfil.jpeg" alt="old profile picture">
+        <figcaption>Old profile picture</figcaption>
+      </figure>
+      <figure>
+        <img src="images/igmar.jpeg" alt="Igmar Bergman portrait 2026">
+        <figcaption>Igmar Bergman portrait, 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tonterog.jpeg" alt="Primer tonter mai creat">
+        <figcaption>Primer tonter mai creat</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tinta.jpeg" alt="circa 2025">
+        <figcaption>Circa 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tobeposted.png" alt="Artwork to be posted">
+        <figcaption>...</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tobeposted.png" alt="Artwork to be posted">
+        <figcaption>...</figcaption>
+      </figure>
+    </section>
+
+    <section class="additional-work" aria-labelledby="comic">
+      <h1 id="more-art-heading">Còmic</h1>
+      <div class="gallery" aria-label="More artwork">
+        <figure>
+          <img src="images/vinyeta1.jpeg" alt="Vinyeta 1">
+          <figcaption>There's no drawing lately</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta2.jpeg" alt="Vinyeta 2">
+          <figcaption>It's not like I got many ideas</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta3.jpeg" alt="Vinyeta 3">
+          <figcaption>Or motivation</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta4.jpeg" alt="Vinyeta 4">
+          <figcaption>There's motivation to think though</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta5.jpeg" alt="Vinyeta 5">
+          <figcaption>Every day I feel my hands further away</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta6.jpeg" alt="Vinyeta 6">
+          <figcaption>But maybe what's inside</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta7.jpeg" alt="Vinyeta 7">
+          <figcaption>Isn't somethin ephmeral </figcaption>
+        </figure>
+        <figure>
+          <img src="images/vinyeta8.jpeg" alt="Vinyeta 8">
+          <figcaption>Maybe it's just nightime. And tomorrow is tomorrow</figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 
@@ -195,6 +309,7 @@ nav {
   <button id="closeLightbox" aria-label="Close image">×</button>
   <button id="previousImage" aria-label="Previous image">‹</button>
   <img id="lightboxImage" src="" alt="">
+  <p id="lightboxCaption"></p>
   <button id="nextImage" aria-label="Next image">›</button>
 </dialog>
 
@@ -203,12 +318,16 @@ nav {
   const images = [...document.querySelectorAll(".gallery img")];
   const lightbox = document.querySelector("#lightbox");
   const lightboxImage = document.querySelector("#lightboxImage");
+  const lightboxCaption = document.querySelector("#lightboxCaption");
   let currentIndex = 0;
 
   function showImage(index) {
     currentIndex = (index + images.length) % images.length;
     lightboxImage.src = images[currentIndex].src;
     lightboxImage.alt = images[currentIndex].alt;
+    lightboxCaption.textContent = images[currentIndex]
+      .closest("figure")
+      .querySelector("figcaption").textContent.trim();
   }
 
   images.forEach((image, index) => {
