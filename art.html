@@ -47,7 +47,7 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 18px;
     }
 
@@ -70,6 +70,11 @@
       margin: 8px;
       text-align: center;
       font-size: 0.9rem;
+    }
+
+    main > .gallery {
+      width: calc(100vw - 48px);
+      margin-left: calc((100% - (100vw - 48px)) / 2);
     }
 
     .additional-work {
@@ -128,7 +133,15 @@
       }
 
       main > .gallery {
+        width: calc(100vw - 32px);
+        margin-left: calc((100% - (100vw - 32px)) / 2);
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 68px;
+        row-gap: 68px;
+      }
+
+      main > .gallery figcaption {
+        margin-top: 38px;
       }
 
       .gallery {
@@ -268,8 +281,8 @@ nav {
 
     <section class="gallery" aria-label="Picture gallery">
       <figure>
-        <img src="images/perfil.jpeg" alt="old profile picture">
-        <figcaption>Old profile picture</figcaption>
+        <img src="images/petithome.JPG" alt="Michael J. Anderson in Twin Peaks">
+        <figcaption>Michael J. Anderson in Twin Peaks, dip pen</figcaption>
       </figure>
       <figure>
         <img src="images/igmar.jpeg" alt="Igmar Bergman portrait 2026">
@@ -282,6 +295,62 @@ nav {
       <figure>
         <img src="images/tinta.jpeg" alt="circa 2025">
         <figcaption>Circa 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="images/senyorota.JPG" alt="2024, reference @earthsworld">
+        <figcaption>2024, reference <a href=https://www.earthsworld.com> EarthsWorld</a></figcaption>
+      </figure>
+      <figure>
+        <img src="images/vampir.jpeg" alt="vampir">
+        <figcaption>Vampiret</figcaption>
+      </figure>
+      <figure>
+        <img src="images/mullholand.JPG" alt="Mullholand Drive Portrait">
+        <figcaption>Justin Theroux in Mulholland Drive, dip pen</figcaption>
+      </figure>
+      <figure>
+        <img src="images/salir.JPG" alt="Artwork to be posted">
+        <figcaption>"Salir", 2024</figcaption>
+      </figure>
+      <figure>
+        <img src="images/perfilsenyor.JPG" alt="Nanu">
+        <figcaption>2025</figcaption>
+      </figure>
+      <figure>
+        <img src="images/senyorainefable.jpeg" alt="Senyora">
+        <figcaption>This one has always refused to be photographed correctly, 2023</figcaption>
+      </figure>
+      <figure>
+        <img src="images/monito.JPG" alt="Monito">
+        <figcaption>Museu Blau de Barcelona</figcaption>
+      </figure>
+      <figure>
+        <img src="images/finestra.JPG" alt="Finestra">
+        <figcaption>The only window my old room had. I want to get it tattooed on my back, 2024</figcaption>
+      </figure>
+      <figure>
+        <img src="images/pov.JPG" alt="Carrer del Conveni">
+        <figcaption>Pov carrer del conveni</figcaption>
+      </figure>
+      <figure>
+        <img src="images/FullSizeRender-3.jpeg" alt="Farta">
+        <figcaption>Farta des de naixament, efectivament. Odiava aquest dibuix i ara li trobo la gràcia, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="images/FullSizeRender-4.jpeg" alt="autorretrat tinta">
+        <figcaption>Dip pen self portrait. Above reads "I need to buy ink"</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tobeposted.png" alt="Artwork to be posted">
+        <figcaption>...</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tobeposted.png" alt="Artwork to be posted">
+        <figcaption>...</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tobeposted.png" alt="Artwork to be posted">
+        <figcaption>...</figcaption>
       </figure>
       <figure>
         <img src="images/tobeposted.png" alt="Artwork to be posted">
