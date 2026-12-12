@@ -5,7 +5,7 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>moiotuka</title>
+  <title>Shit I'm Blasting</title>
 
   <style>
     * {
@@ -28,14 +28,23 @@
 
     h2 {
       font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
-      font-size: 23px;
+      font-size: 34px;
     }
      h3{
         font-size:16px;
         font-family: arial, sans-serif;
+      
     }
     h4{
-        font-size:18px;
+        font-size:24px;
+       text-decoration-line: underline;
+        text-decoration-style: double;
+
+    }
+    h6{ 
+      font-size: 18px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+
     }
     #article1 {
       background-color: #f3f2b688;
@@ -57,21 +66,118 @@
 
     .columns {
       display: grid;
-      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-      grid-template-areas: "decoracio text";
+      grid-template-columns: minmax(0, 4.2fr) minmax(0, 1.127fr);
+      grid-template-areas: "text decoracio";
       gap: 24px;
       align-items: start;
       width: 100%;
       margin: 0 auto;
     }
-    .decoracio {
+    .decoracio-stack {
       grid-area: decoracio;
-      padding: 19px;
+      display: grid;
+      gap: 38.5px;
+      align-content: start;
+      min-width: 0;
+      margin-top: 41px;
+    }
+    .decoracio {
+      max-width: 352px;
+      padding: 11px;
+      background-color: #6056b949;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       text-align: left;
-      margin-top: 20px;
+      margin: 0 auto;
+    }
+    .decoracio h2 {
+      margin: 0 0 11px;
+      font-size: 22px;
+    }
+    .collage {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: repeat(3, minmax(0, 1fr));
+      gap: 5.5px;
+      aspect-ratio: 1;
+    }
+    .decoracio .december-feature {
+      grid-column: 1 / span 2;
+      grid-row: 1 / span 2;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+    }
+    .december-slot {
+      background-color: rgba(255, 255, 255, 0.45);
+  
+    }
+    .decoracio img.december-slot {
+      height: 100%;
+      max-height: none;
+      object-fit: cover;
+    }
+    .december-slot--side-top {
+      grid-column: 3;
+      grid-row: 1;
+    }
+    .december-slot--side-bottom {
+      grid-column: 3;
+      grid-row: 2;
+    }
+    .december-slot--bottom-left {
+      grid-column: 1;
+      grid-row: 3;
+    }
+    .december-slot--bottom-right {
+      grid-column: 2;
+      grid-row: 3;
     }
     .text {
       grid-area: text;
+    }
+    .text img {
+      display: block;
+      max-width: 360px;
+      height: auto;
+      margin: 20px auto;
+    }
+    .text figure {
+      display: grid;
+      grid-template-columns: 1fr;
+      margin: 20px auto;
+    }
+    .text figure .figure-images {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+    .text figure .figure-images img {
+      width: auto;
+      max-width: min(403.2px, calc(40.32% - 4.032px));
+      margin: 0;
+    }
+    .text figure .figure-images video {
+      display: block;
+      width: auto;
+      max-width: min(443.52px, calc(44.352% - 4.4352px));
+      height: auto;
+    }
+    .text figure figcaption {
+      margin: 13px 150px 0;
+      text-align: center;
+      font-size: 70%;
+    }
+    .text figure.armenia-figure figcaption {
+      margin-left: 0;
+      margin-right: 0;
+    }
+    .quote-columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
     }
     .text,
     .decoracio {
@@ -168,8 +274,11 @@
       .columns {
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
-          "decoracio"
-          "text";
+          "text"
+          "decoracio";
+      }
+      .decoracio-stack {
+        margin-top: 28px;
       }
     }
 
@@ -204,21 +313,491 @@
     <a href="literatura.html">Literatura</a>
     <a href="blasting.html">Shit I'm Blasting</a>
   </nav>
-
+  <h1>Shit I'm Blasting</h1>
+  <h6>In this section I rant about music. Every month I choose an album, and every week a song, all based on what I'm listening at the time. Kind of a music diary. 
+    <br>Please if you have any music recommendations, email me!!<br>Please! Feed me! more! music!!! juliacabarrocasberrio@gmail.com</h6>
   <main class="columns">
     <section class="text">
+       <div class="dropdown-container">
+        <select class="jump-menu" onchange="location = this.value;">
+          <option value="">Jump to month</option>
+          <option value="#subject1">December 2026</option> 
+          <option value="#subject2">November 2026</option>
+          <option value="#subject3">October 2026</option>
+        </select></div>
+
         <div class="text">
-         <h1>Secció en construcció! Paciència senyors meus!</h1>
+              <div id="article1">
+               <p id="subject1"> <h2>December 2026: <em>Twin Fantasy (Face to Face)</em> 'till my death</h2> 
+                <em>It'll be a hard month of music to talk about since it's been mainly one album and nothing else. I'm addicted, Will Toledo take all my money please and thank you.</em>
+                 <h4>Album Of The Month</h4>
+                I've been listening to the same EP from <strong>Car Seat Headrest</strong> since 2021, <strong><em>Living While Starving</em></strong> (home to bangers like
+                <em>It's Only Sex</em> or <em>I Hate Living</em>), and never really ventured into other music from the band. I had seen the album cover from <em>Twin 
+                  Fantasy</em> many times and I got a friend who's obsessed with them, so I gave it a try on the 2nd of this month. And well it's been the 
+                  album I listen to
+                  when I wake up, go to bed, or anything in between. It's not only that I want to listen to it but nothing else fixes the ich if I try other music.
+                  <figure>
+                  <div class="figure-images">
+                    <img src="images/tuinfa.jpg">
+                    <img src="images/lws.jpg">
+
+                  </div>
+                  <figcaption><em>Fun fact, the cover for <em>Twin Fantasy</em> (left, duh) was drawn by Will Toledo in 2011</em></figcaption>
+                </figure><br>
+                The 2018 version is a <strong>remake of the original 2011 album</strong>. The old one gets called <em>Twin Fantasy (Mirror to Mirror)</em> while the 2018 is the <em>Face to Face</em>
+                version of it. Massive win in remaking the tracks; Toledo has grown a lot as a vocalist in those years and the production is *chef's kiss*.
+                I will <strong>NOT speak as much as I'd like</strong> about the album, otherwise this would have to be a whole section on the blog; it's a concept album, so there's way much to unload.
+                <br><br>And I've seen enough of CSHR fans being annoying online. I now fully get why, but still I'll have mercy on anyone who doesn't particularly care. <br><br>
+                I really love the classic <em><strong>Sober to Death</strong></em> track, but <em><strong>Beach Life-In-Death</strong></em> is my favorite, 
+                closely followed by <em><strong>Bodys</strong></em>. The riffs are <em>too catchy</em> for my own good: I also wake up with the lyrics in my head. 
+                Toledo is a crazy good lyric writer, and manages to pair the words sarcasm, character, hurt and horror with the music perfectly; he keeps you on your toes,
+                never knowing where the track will go. He doesn't really restrict his composition to <strong>traditional structures</strong>, which works absolutely
+                 in his favor. There's clearly a very defined picture of what he envisioned the album to be when you compare the original with the 2018 version;
+                  7 years of overthinking about it most probably went into the remaking of this.
+                 <br><br> I've listened to him for a while and I'm completely convinced he's just autistic. Confirmation bias? Projection? sure. But try and prove me wrong bitch. 
+                 I could make a PowerPoint about why. But I'll spare you.<br><br>
+                 Some of my favourite lyrics are:
+                 <hr>
+                 <div class="quote-columns">
+                   <blockquote><em>
+                    What should I do? (Eat breakfast)<br>
+                    What should I do? (Eat lunch)<br>
+                    What should I do? (Eat dinner)<br>
+                    What should I do? (Go to bed)<br>
+                    Where can I go? (Go to the store)<br>
+                    Where can I go? (Apply for jobs)<br>
+                    Where can I go? (Go to a friend's)<br>
+                    Where can I go? (Go to bed)<br></em>
+                    <h3>From <em>Beach Life-In-Death.<br></em>Very simple, well-executed. 
+                    As someone who thrives on rutine this hits harder than it should.</h3><br>
+                   <em> I am almost completely soulless<br>
+                    I am incapable of being human<br>
+                    I am incapable of being inhuman<br>
+                    I am living uncontrollably<br><br>
+
+                    It should be called anti-depression<br>
+                    As a friend of mine suggested<br>
+                    Because it's not the sadness that hurts you<br>
+                    It's the brain's reaction against it</em><br>
+                    <h3>Also from <em>Beach Life-In-Death</em>.</h3><br>
+                   <em> He died in an explosion<br>
+                    Of mixed media and poorly written reviews<br>
+                    And some stammering drunk who tried to tell him how good his shit was<br>
+                  "That's- that's, ah- that's- that's some good- good shit, man"<br><br>(...)<br><br>We're getting old<br>When will we walk in each other's majestic presence?<br>
+                  Listen, hear my words <br>They're the ones you would think I would say if I was John Linnell<br>Or trying to be John Linnell<br><br>
+                  I am love <br>I am love<br>I would sleep naked<br>Next to you naked<br>I am love<br>I am love<br>
+                    </em> <h3><em>Cute Thing</em>, the first part is so funny to me</h3><br>
+                    <em>You should've seen my cursive back then<br>
+                    Every letter was above the line<br>
+                    My Ps and Qs raised their stems<br>
+                    So nothing crossed beneath<br><br>
+                    I'm a little better now<br><br>
+                    You never lifted your voice<br>
+                    You never raised your hands<br>
+                    You never showed me your inhuman<br>
+                    You understand</em><br>
+                    <h3><em>Nervous Young Inhumans</em></h3>
+
+                   </blockquote>
+                   <blockquote>
+                  <em>That's not what I meant to say at all<br>
+                   I mean, I'm sick of meaning<br>
+                    I just wanna hold you<br>
+                    But that's not what I wanted to say at all<br>
+                    I mean, I'm sick of meaning<br>
+                    I just wanna hold you<br>
+                    Is it the chorus yet?<br>
+                    No!<br>
+                   it's just a building of the verse<br>
+                    So when the chorus does come<br>
+                    It'll be more rewarding<br><br> (...)<br><br>
+                    I keep so quiet it's hard to tell I'm alive<br>
+                    Everybody is swinging their hips (now)<br>
+                    Everybody is giving the waitress tips<br>
+                    Everybody's dancing all of the dances<br>
+                    Everybody's dancing every dance right now!<br></em>
+                    <h3>From <em>Bodys</em></h3><br>
+                    <em>And I sat there on the steps<br>
+                   Considering death<br>
+                    There were only seconds left<br>
+                    Of the night<br>
+                    And I said hell is the sun<br>
+                    Burning forever at the centre of things<br>
+                    A ball on fire at the centre of things<br>
+                    A brain on fire at the centre of things<br></em> <h3>From <em>High to Death</em></h3><br>
+                    <em>The ripping of the tape hurts my ears<br>
+                    In my years, I've never seen anyone quit quite like you do<br>
+                    Twin bruises on my shins<br>
+                    From where I kicked the back of the seat in<br>
+                    They meant what I went through for you<br>
+                    But now they're fading, now they're gone<br><br>(...)<br><br>These teenage hands will never touch yours again<br>
+                    But I remember you<br>
+                    You had a body<br>
+                    You had hands and arms and legs, and et cetera <br><br>(...)<br><br>I'm not gonna end up a nervous wreck<br>
+                    Like the people I know who are nervous wrecks<br>
+                    Though I'm not gonna name names<br>
+                    Yours was an exception<br>
+                    Did the sound just stop?<br>
+                    At the end of every day<br>
+                    There'll be nothing left to say<br>
+                    There'll be no backstage pass<br>
+                  </em> <h3>From <em>Famous Prophets (Stars)</em>. Again this is so funny to me. Very sad as well, but descriving someone you loved as <em>"you had hands and arms and legs and et cetera" is hilarious to me</em></h3>
+                   </blockquote>
+                 </div>
+                 <hr>
+                 <p>If you're a regular person wondering what the autistic experience feels like, that's what the autistic experience feels like.<br> I really can't put into words
+                  <strong>how much humor</strong> I see in this album. It's <em>so, so sad</em>, and I still laugh at it. The experience of remembering someone you used to love but had a horrible time 
+                  with is very hard to put into words, but it's greatly conveyed here; a mix of <strong>despair and deep care</strong>. Very well expressed horror. I'm also touched
+                  by the descriptions of not feeling human and not being inhuman either. The album is full of dualities, from the concepts, tracks, vocal textures, even moods.
+                  <br><br> Also <strong>Will Toledo is a furry, and I 
+                    think that's great</strong>. One more point for the autism allegations.
+                 </p>
+                 <p><h4>First Week: Yes you guessed it it's <em>My Boy (Twin Fantasy)</em>!!!</h4>
+                  Well, I'm afraid there's not a lot of variety to choose from in this week's repertoire. But this one is a song I've not quoted above, <strong><em>My Boy</em></strong>, 
+                  the album opener (<em>have you noticed I have something for album openers? I just did myself</em>). This is quite a simple song, but <strong>I.Love.It.</strong><br><br>
+                  It's the track that's been playing in my head each morning when waking up: <strong><em>My boy, we don't see each other much. My boy, we don't see each other much. It'll take some time, but somewhere down the line. We won't be alone</em></strong>
+                  <br> That's the whole lyrics, on repeat, for the 2:52 minute long track. I'm not sure what this says about myself. But I'm all good! : )
+
+                 </p>
+
+
+              </div><br>
+        
+            </p>
+
+        
+      
+              <div id="article2">
+                <p id="subject2"> <h2>November 2026: Bala Desejo and Pink Floyd</h2><em>A tribute to my old flatmate who
+                   opened my eyes to the Brazilian music ecosystem, and a revisit to my personal classics</em>
+                   <h4>Album Of The Month</h4>
+                   This month's album shall be a discovery I made a while ago: at the time my flatmate (a Colombian man in his 30’s who was studying a Master's degree in jazz flute
+                    and composition) and I were talking about music and he started going on about how <strong>Brazil was one of <em>the places</em> where some
+                   jazz fusion musicians went</strong> to do experimental music and blends of style (Wayne Shorter and Herbie Hancock 
+                   apparently where doing their thing down there back in the 70’s).<br><br>
+                   He then showed me an album by <strong>Zé Ibarra, <em>“AFIM"</em></strong>, which I loved and got very excited because it was released not so long ago.
+                   I always find that music I like is usually older so it's nice to catch something cool and contemporary to force myself to experience a bit of modernity.<br><br>
+                  This fella Zé Ibarra had a couple songs in this month's album <strong><em>"SIM SIM SIM”</em></strong> by <strong>Bala Desejo</strong>,
+                   and that's how it came onto my lap of knowledge. Thanks Mr. Ibarra, thanks Javier.
+                   <figure>
+                  <div class="figure-images">
+                    <img src="images/simsimsim.jpg">
+                  </div>
+                  <figcaption><em>SIM SIM SIM, 2022. I really like the graphic design on this.</em></figcaption>
+                </figure><br>
+                The group’s integrants are <strong>Dora Morelenbaum, Julia Mestre, Lucas Nunes,</strong> and <strong>Zé Ibarra</strong>, all of them Brazilian and very very talented.
+                 The album’s very fun and varied,
+                 doesn't really restrict itself for the sake of fitting into any style; I've come to think Brazilians are very good at making music that refuses to be pinned down
+                  to a specific style or genre. But I'm a random European lady who’s never gone to America so take all my opinions with a shovel of salt please.
+                </p><p>Some of the songs are very fun and jolly, while some of them are ballads or slower songs; still all of them have a lot of charisma. The winds and
+                 percussion are delicious. Very nice to listen to in the morning. Apparently <strong>Bala Desejo won a Latin Grammy with this album</strong>. 
+                 I had no idea until writing this, good for ‘em I guess.<br><br>
+                My top songs in no specific order are: <strong><em>Lua Comanche, Passarinha, Muito Só, Nesse Sofá,</em></strong> and <strong><em>Dourado Dourado</em></strong>.
+                 It's so good even my brother liked some songs. 
+                And he loves to disregard my music taste, so that in itself says something positive about the album</p>
+
+
+                <p>
+                  <h4>First week: Pink Floyd’s <em>Wot’s…Uh the Deal</em></h4> 
+                  It says in my main page <strong>I'm a sucker for Pink Floyd</strong> and I hadn't mentioned them yet. 
+                  I'm at the verge of a physical death and my morphine is talking about Pink Floyd. It won't be the last time I rant about it so you’ve been warned.<br><br>
+
+                  Found in one of the most overlooked albums in Pink Floyd’s discography, <em>Obscured by Clouds, <strong>Wot’s…Uh the Deal</strong></em> was one of the songs that switched a button 
+                  in my brain and helped me escape chronic depression (lol). There's something so beautiful, hopeful and soft about some songs in Pink Floyd's firsts albums.
+                 Everyone loves the despair of <em>The Dark Side Of The Moon</em>, which I get, but albums like <em>Meddle, Atom Mother's Heart</em> and <em>Obscured By Clouds</em> 
+                 seem to <strong>have been
+                 forgotten about in the collective imagination when we think of Pink Floyd</strong> (with some exceptions like <em>Echoes</em>, yes), and yet it's in those albums where
+                 I find <strong>true expressions of hope and happiness</strong>.<br><br>
+                <em>Wot’s…Uh the Deal</em> is usually one of the winners in the “make me sob” contest. Not because it's sad but because of how pure and true it feels.
+                 David Gilmore’s voice and song writing has some of the fault, but it’s Roger Water’s lyrics which manage to tear my heart apart completely.
+                 I'm even planing on getting a tattoo of the lyrics at some point (and I'm a hater for lyrics tattoos).
+
+                   <figure>
+                  <div class="figure-images">
+                    <img src="images/obscured.jpg">
+                  </div>
+                  <figcaption><em>Obscured by Clouds, 1972. Turns out the album cover is a frame of the french film which features the album's music. 
+                    Pink Floyd did lots of music for films back in the day; More comes to mind, another underrated album imo. And yes I know I'm calling a bloody
+                     Pink Floyd album underrated. Deal with it, or as we say in catalan, posa’t-hi fulles.</em></figcaption>
+                </figure><br>
+                My highlights on the song are, firstly, the <strong>brilliant piano solo by Rick Wright</strong>, Gilmore’s lovely playing
+                 (as usual; the man <em>sings with his guitar</em>). And then the lyrics do all the heavy lifting in
+                  terms of the magical depression-disolving effects.<br><br>
+                  <hr><br><em>
+                  Heaven sent the promised land<br>
+                  Looks alright from where I stand<br>
+                  <strong>'Cause I'm the man on the outside looking in</strong><br><br>
+
+                  Waiting on the first step<br>
+                  Show me where the key is kept<br>
+                  <strong>Point me down the right line because it's time<br>
+                  To let me in from the cold<br>
+                  Turn my lead into gold<br></strong>
+                  'Cause there's a chill wind blowing in my soul<br>
+                  And I think I'm growing old<br><br>
+                  (...)<br><br>
+                  Someone sent the promised land<br>
+                  <strong>And I grabbed it with both hands<br>
+                  Now I'm the man on the inside looking out</strong><br><br>
+
+                  Hear me shout '<strong>Come on in</strong>. What's the news and where've you been?'<br>
+
+                  </em><br><hr><br>
+                  These are the main fragments of the song that make my ass go “buaahhh". I think the lyrics are self explanatory as of
+                   why I think it's a lovely message. I really do get the "<em>point me down the right line because it's time to let me in from the cold</em>”.
+                    So, ditch those SSRI’s and just listen to <em>Obscured By Clouds</em> relentlessly! This is not medical advice.
+                </p>
+                <p><h4>Second week: <em>Step by Step</em>, Alan Parsons Project</h4>
+                  Released in 1982, <em>Eye in the Sky</em> is one of those pieces of art that never goes out of fashion. 
+                  The reception at the time was massive and it’s aged just like fine wine. I love how it’s the type of album <strong>both me and my dad would enjoy</strong> and sing along to.<br><br>
+                  <strong><em>Step by Step</em></strong> is not the best song of the album but it’s one of those songs that get in my head and won’t come out.
+                   As the Germans would say, it’s an <em>Ohrwurm</em> (Ear worm).<br>
+                  I love the guitar riff in the intro and later solo, the <strong>unapologetic 80s disco beat</strong>, the funky vocals, <strong>the cowbell</strong> (<em>I’m a sucker for those</em>). 
+                  It’s quite a simple song compared to other ones on the album, but you can’t help but dance to its groove.
+                  <figure>
+                  <div class="figure-images">
+                    <img src="images/alanparson.jpg">
+                  </div>
+                  <figcaption><em>Credits: Alan Parsons, Eric Woolfson, David Paton,
+                     Ian Bairnson, Stuart Elliott, Lenny Zakatek, Andrew Powell, John Wallace, Mel Collins, Chris Rainbow, Colin Blunstone, Dave Terry, Bob Howes</em></figcaption>
+                </figure><br>
+                If you listen to it, I’m sure you’ll find yourself mindlessly singing: “<strong><em>Step by step, little by little (move a little closer to me), step by step,
+                take it line by line (one day at a time)</em></strong>”<br><br>
+                I remember the summer when I was 17, blasting this album along with <em>The Turn of a Friendly Card</em> and <em>Ammonia Avenue</em> non-stop for 3 months, and then never
+                picking them up again. I’m very glad I decided to listen to The Alan Parson’s Project again! All thanks to my insistence on abandoning modern music platforms
+                 and going back to mp3 players (<em>I hope Spotify and Apple Music die a terrible death</em>), I’m rediscovering my own music taste.
+                </p>
+                <p><h4>Third Week: <em>Ponta de Areia</em>, by Wayne Shorter and Milton Nascimento</h4>
+                  With Nascimento's vocals and Herbie Handcock's keyboards (<em>I swear you lift a rock and you fins Herbie Handcock</em>), <em>Ponta de Areia</em> is the first song
+                  in the 1975s album <strong><em>Native Dancer</em></strong>, from Shorter's time in Brazil. It's not the craziest song from him (far from it), but I'd call it
+                  an aquired taste every day of the week. I love it and I'd wish it were a longer track, but it definitively took a couple or three times of listening to it to
+                  finally really enjoying it.<br><br> The soprano solo is what you expect from Wayne: <strong>Simply magic</strong>. There's no one on this earth that plays the saxo like him.
+                   And that's not to say he's the best, but instead he's got a <strong>completely unique</strong> way of sounding. You can hear two seconds of any of his solos and you just <em>know</em> it's him. 
+
+                  <figure>
+                  <div class="figure-images">
+                    <img src="images/nativedancer.jpg">
+                  </div>
+                  <figcaption><em>Artwork by Nancy Donald and photography by Kenneth McGowan</em></figcaption>
+                </figure><br>
+                The lyrics of the song are quite abstract (at least to me), and even with translation tools I can't quite make out what the meaning or theme is. Nevertheless,<strong> it's always nice to
+                hear Brazilian in one's ears</strong>. It's an album I'd define as <em>eclectic</em>, and the opening song lands nicely in that category.<br></p>
+
+
+                <p><h4>Forth Week: From <em>Bubbles</em> to <em>A.D.D. (American Dream Denial)</em>, by my dearest, System Of A Down</h4>
+                If you were to see my many allusions to Pink Floyd, you'd assume it's my favorite band. <strong>Wrong!</strong> I've been quite obsessed with System Of A Down since, let's see...2014?<br> 
+                I somehow discovered them through the internet when  I was around 9; I remember listening to <strong><em>Sugar</em></strong> for the very first time and not understanding a single thing
+                of what was going on (<em>Mind you, at this time the most "hardcore" thing I listened to was Nirvana and AC/DC, so you can understand the shock</em>).
+                 I just knew I loved
+                whatever the hell was going on in my headphones. Next on my discovery voyage was <strong><em>Question!, Hypnotize</em></strong>, and, of course, <strong><em>Lonley Day</em></strong>. <br><br>
+                And, ever since, no matter what was going on in my life, no matter what I was or wasn't listening to, <em>System Of A Down</em> has been by my side. It's funny to me to think they only have
+                5 albums; They just <strong><em>never</em> get old</strong>. From the second I found their music I was mezmerized (<em>Get it?</em>) by Serj Tankian's vocals, the overall flow and 
+                flexibility of the fast-paced rhythms, and the manic political-poetry they write for lyrics.
+                   <figure>
+                  <div class="figure-images">
+                    <img src="images/soad.png">
+                  </div>
+                  <figcaption><em>Steal This Album! was, coincidentaly, SOAD's album with less copies <strong>sold</strong>. I belive you know what's implied.</em></figcaption>
+                </figure><br> 
+                I could not pick a single song from this album, so disregarding my own made-up rules, this week's songs are <strong><em>Bubbles, Boom!, Nüguns</em></strong>,
+                 and <strong><em>A.D.D. (American Dream Denial)</em></strong>. The album itself has most of the tracks connected so they feel like a cohesive piece,
+                  many times with a song end or beginning going unnoticed unless you know them by heart; That's why I'm unable to pick just one. <br><br>
+                  I think SOAD does a very good job at conveying the anxiety and violence our world lives in. Serj lyrics are out of this world, so weird, so poetic,
+                  so vile and obscene: it's a constant throughout their discography.<br><br>
+                  <hr><br><u>Lyrics from <em>Bubbles</em></u><em><br><br>
+                  Seeing you believing, us adhering,<strong> we're the power struck</strong><br>
+                  <strong>Believing, then kneeling, appeasing</strong>, the power struggle<br>
+                  <strong>We're left with no arms right in the power struggle</strong><br><br> (...) <br><br>May I remind you, may I remind you, may I remind you<br>
+                  (Bad men would have told us the lie)<br><br><br>
+                 </em><u>Lyrics from <em>Boom!</em></u><br><br>
+                 <em>
+                   I've been walking through <strong>your streets</strong><br>
+                    Where all your money's earning<br>
+                    Where all your buildings crying and clueless neckties working<br>
+                    Revolving fake lawn houses, housing all your fears<br>
+                    Desensitized by TV<br><br>
+                    <strong>Overbearing advertising, god of consumerism</strong><br>
+                    And all your crooked pictures looking good<br>
+                    Mirrorism, <strong>filtering information for the public eye</strong><br>
+                    Designed for profiteering your neighbor, what a guy<br><br><br>
+                 </em>
+                 <u>Lyrics from <em>A.D.D.</em></u> <br><br>
+                 <em>We fought your wars with all our hearts<br>
+                  <strong>You sent us back in body parts</strong><br>
+                  You took our wills with the truth you stole<br>
+                  We offer prayers for your long lost soul<br><br>
+                  The remainder is <strong>an unjustifiable<br>
+                  Egotistical power struggle</strong><br>
+                  At the expense of the American dream<br><br>(...)<br><br>
+                  <strong>There is no flag that is large enough<br>
+                  To hide the shame of a man in cuffs</strong><br>
+                  You switched the signs then you closed their blinds<br>
+                  <strong>You changed the channel and you changed their minds</strong><br><br>
+                 </em>
+                 <hr>
+                </p><p>Tankian manages to do something I'm deathly jealous of: He can convey <em>exactly</em> what the invisible loopholes used by the capital and the elites are, 
+                  in a raw yet poetic manner. He has the gift of accurately communicating what the problems of society are and how they manifest. If you hear him, you're 
+                  <strong>compelled</strong> to listen to his point. <br><br>I discovered long ago they were all <strong>Armenian-American</strong>, and went down the rabbit hole of the Armenian Genocide,
+                  something I would probably never have done otherwise. I've always been intrigued with how their heritage subtly shows in their music: It's almost hard to pinpoint if you've
+                  never listened to their whole discography, but it's definitively there;<strong>in the rhythms</strong>, in the melodies, in the message. The implications of being a war or genocide refugee living
+                   in the USA 
+                  are surely very complex, <strong>more than I could wish to comprehend</strong>.<br><br>
+                   Serj was born in Lebanon, leaving for the USA when he was 7 because of the <strong>Lebanon civil war</strong> of 1975, his 
+                  grandparents all being survivors of the Armenian Genocide (which may argue is still going on since the 1890s, by the way). John Dolmayan was also born in Beirut, Lebanon, and like Tankian his 
+                  family escaped because of the war. Shavo Odadjian <strong>is the only one of the four born in Armenia</strong>, in USSR times, and he emigrated when he was 5.
+                   Daron was born in California to Armenian-Iraqi parents. All of them met in the USA and were affected differently by the aftermath of the genocide, either by their place of birth not being Armenia,
+                   their cultural roots (Armenian culture is also deeply rooted in <strong>Orthodox Catholicism</strong>), the horror that shaped their family's lives, etc.
+
+                   <br><br> Knowing about the Armenian Genocide and loving the band so much even made me want to set foot in the country. I went to Tbilisi, Georgia, in 2024, (place I 
+                   mainly choose because of the proximity to Armenia), and was happy to discover <strong>flights to Yerevan were cheaper</strong> than Georgia's, so my friend and I could fly there 
+                   and take a bus along the border.<br> I'm sad I spent only some 30 odd hours in the 
+                   country <em>(half of those in a small bus)</em>, and didn't get to see much. But the little I saw enamored me. The bus trip memories are some of my most cherished from those two weeks;
+                   I got to understand, if even just a little, what they meant in <em>Holy Mountains</em>:<br><br><em><strong>Can you feel their haunting presence?<br>
+                  Can you hear the Holy Mountains? </strong></em><br><br>
+                  
+                </p>
+                <figure class="armenia-figure">
+                  <div class="figure-images">
+                    <video controls>
+                      <source src="images/videoarmenia.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                    <img src="images/fotoarmenia.jpg" alt="Foto Armenia">
+                  </div>
+                  <figcaption><em>Some shaky, crappy, low quality videos and pics are all I have left from Armenia. Still, I know no picture can do justice to those mountains.<br> I can't wait to go back and see the country for good.</em></figcaption>
+                </figure>
+                <p>
+
+
+                  <br> Back to topic, Serj writing is something I deeply admire and makes me wish to be as articulate as he is in his art. Politics and global class phenomena
+                  are incredibly hard to express, let alone summarize in a few words on a song verse. But he does. Mix this with the crazy fast-paced, exciting melodies, the intense percussion,
+                  the almost <em>stylized</em> guitar riffs, and the backing vocals by Daron Malakian, and you have yourself a band that will be remembered as long as humans live (<em>Or at
+                     the very least as long as I live and don't get dementia</em>)<br><br> Back to the topic of vocals, it's quite amazing to hear how Serj sings; he has such <strong>control
+                     and a mixture of techniques</strong>, all executed <em>flawlessly</em>, there's not one single song in SOAD history I'd say has improvable singing. I still remember when there was some weird
+                     trend of classical and professional singers reacting to System Of A Down on Youtube. <em>Chop Suey!</em> was the classic choice. Funny times.<br><br>
+                      I also feel like Malakian doesn't get enough credit as the second vocalist. It's very hard to balance two voices at the same time, 
+                      especially in metal and <strong>especially with one of them being Tankian's</strong>, but Daron Malakian has a quite
+                     soft, higher pitched voice that complements the other <em>perfectly</em> while still achieving crazy raspiness and screeches.<br><br> I could go on for ages about
+                     SOAD, so I'll shut up now. Just <strong>listen to their music if you haven't</strong> yet. 
+
+
+                </p>
+              </div><br>
+              
+              
+        
+      
+
+
+
+
+              <div id="article3">
+                <p id="subject3"> <h2>October 2026: Synth Bach and Primus</h2> <em>Fall and re-watching A Clockwork Orange for the 20th time have inserted Bach
+                   and Beethoven played with synth into my music platforms and looks like there’s no bloody stopping it</em><br><br>
+                   <h4>Album Of The Month</h4>
+                   This Album Of the Month will be Wendy Carlo’s <em><strong>Switched-on Bach</strong></em>. Released in 1968 by her and Benjamin Folkman, I’m sure the classical
+                   community and the Mood Synthesizer guys did not expect to bump into eachother because of a pioneering trans woman
+                   changing the story of 21st century music.
+                </p>
+                <figure>
+                  <div class="figure-images">
+                    <img src="images/Bach1.jpg" alt="Switched-on Bach"><img src="images/bach2.jpg" alt="Bach image">
+                  </div>
+                  <figcaption><em>Wendy Carlos was on of the main reasons synthesizers went from niche weird things
+                     (people in the 60's called electronic music "synthetic" music), to a respectable way of playing an instrument (kinda)
+                      and making music. Cute.</em></figcaption>
+                </figure><br>
+                <p>You can find some of it on <a href=https://soundcloud.com/jib-1-1/bach-sinfonia-to-cantata-29-switched-on-wendy-carlos-1968>Soundcloud</a>, not on many platforms otherwise. Quite hard to come across really.<br><br>
+
+              I discovered her thanks to one of my fav white misogynistic men, <strong>Mr. Stanley Kubrick!</strong>
+              Lovley stuff his stuff. Still a prick sometimes.
+
+              He collaborated with Wendy Carlos for the music played in <strong><em>A Clockwork Orange</em></strong> (1971), 
+             bangers within bangers. She also did the main title for <strong><em>The Shining</em></strong> (1980)</p>
+             <figure>
+                  <div class="figure-images">
+                  <img src="images/wendyc.webp">
+                  </div>
+                  <figcaption><em>Wendy Carlos, 1978</em></figcaption>
+                </figure><br>
+                <p>Good for her for not being on Spotify, used to be a problem for me but not anymore!
+                   Investing in a Mp3 player has been a game changer. Definitively recommend.</p> 
+                   <p><h4>Song Of The Week</h4> Unfortunatelly, October will only have one song of the week. Runin’ late. <br>
+                    Since everything has been barroque music, we'll change it up for PRIMUS’s masterpiece <strong><em>To Defy The Laws Of Tradition.</em></strong>
+                     What a way to open a debut album.</p>
+                     <figure>
+                  <div class="figure-images">
+                    <img src="images/primus1.jpg">
+                  </div>
+                  <figcaption><em>PRIMUS first studio album, <em>Frizzle Fry</em> (1988), absolutely ahead of its time. IMO PRIMUS can be credited 
+                    for the birth of nu-metal but that’s conversation for any other day and the metalcore people might get upset,
+                     so let’s change the topic.</em></figcaption>
+                </figure><br>
+                <p>
+                  PRIMUS is a band I struggled getting into at first, but now I can’t go back: it’s just too good. Les Claypool is absolutely nuts for playing the way he plays 
+                   singing the way he does at the same time and at that goddamn speed. <strong><em>Pork soda</em></strong> (1993) is a close second to <em>Frizzle Fry</em> for me.
+                  You can find their music in all platforms.<br><br>
+                  The lyrics are political in typical PRIMUS fashion: Strikingly satirical but very compelling.<br> The song goes:<br><br>
+                  <em>What if Christmas didn't come this year<br>
+                  And no one paid for Christmas cheer?<br>
+                  Who would cry the biggest tear<br>
+                  The child or the store?<br><br>(...)<br><br> To defy the laws of tradition<br>
+                  Is a crusade only of the brave (x2) <br><br>(...)<br><br>
+                  Suppose the taxman, he comes to town<br>
+                  And you don't lay your money down<br>
+                  Yet Mr. Jones he killed Mr. Brown the other day, hey<br>
+                  Well, I wonder, who's gonna go to hell?
+                  </em></p>
+                  <p>I find the song very in tune with <strong><em>Too Many Puppies</em></strong>, the third song of the album, in regards of the acid humour PRIMUS uses to describe
+                  violence, inequality and generaly stupid social tendencies and rules. It's said the latter is the first song Les Claypool ever wrote for PRIMUS. I'm sure one day I'll talk about
+                  it in more depth: It's very catchy and well-written. </p>
+
+
+                  <figure>
+                  <div class="figure-images">
+                    <img src="images/leec.jpg">
+                  </div>
+                  <figcaption><em>Les Claypool (2011). Funny-looking fella, probably a funny fella in general.
+                     Maybe one of the best bassists of all time, and he chooses to put that talent doing whatever it is he does. Great stuff.</em></figcaption>
+                </figure><br><p>
+                  <strong>PRIMUS SUCKS!!</strong>
+                </p>
+             </div><br>
+        
 
 
         </div>
+        
     </section>
 
+    <div class="decoracio-stack">
     <section class="decoracio">
-        <img src="images/perfil.jpeg" alt="perfil dibuix">
-             
-
-
+      <h2>December 2026</h2>
+      <div class="collage">
+        <img class="december-feature" src="images/tuinfa.jpg" alt="Twin Fantasy album cover">
+       <img class="december-slot december-slot--side-top" src="images/lws.jpg" alt="Living while Starving">
+        
+      </div>
     </section>
+     <section class="decoracio">
+      <h2>November 2026</h2>
+      <div class="collage">
+        <img class="december-feature" src="images/simsimsim.jpg" alt="Sim Sim Sim">
+        <img class="december-slot december-slot--side-top" src="images/obscured.jpg" alt="Wot's... Uh the Deal">
+        <img class="december-slot december-slot--side-bottom" src="images/alanparson.jpg" alt="Step by Step">
+        <img class="december-slot december-slot--bottom-right" src="images/nativedancer.jpg" alt="Ponta de Areia">
+        <img class="december-slot december-slot--bottom-left" src="images/soad.png" alt="Steal This Album! cover">
+      </div>
+    </section>
+     <section class="decoracio">
+      <h2>October 2026</h2>
+      <div class="collage">
+        <img class="december-feature" src="images/Bach1.jpg" alt="Switched-on Bach">
+        <img class="december-slot december-slot--side-top" src="images/primus1.jpg" alt="To Defy The Laws Of Tradition">
+      
+      </div>
+      </div>
+    </section>
+    </div>
   </main>
   </body>
