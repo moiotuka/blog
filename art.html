@@ -96,10 +96,9 @@
       gap: 12px;
     }
 
-    @media (min-width: 701px) and (pointer: coarse) and (hover: none) {
-      .additional-work {
-        width: calc(100vw - 48px);
-        margin-left: calc((100% - (100vw - 48px)) / 2);
+    @media (min-width: 701px) and (max-width: 1366px) {
+      main > .gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
 
       .additional-work .gallery {
@@ -114,6 +113,37 @@
 
       .additional-work .gallery figcaption {
         margin-top: 8px;
+      }
+    }
+
+    @media (min-width: 701px) and (max-width: 1366px) and (orientation: landscape) {
+      .additional-work {
+        width: calc(100vw - 48px);
+        margin-left: calc((100% - (100vw - 48px)) / 2);
+      }
+
+      main > .gallery {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .additional-work .gallery {
+        column-gap: 5.2vw;
+        row-gap: 32px;
+        padding-inline: 1.6vw;
+      }
+    }
+
+    @media (min-width: 701px) and (max-width: 1366px) and (orientation: portrait) {
+      .additional-work {
+        width: calc(100vw - 48px);
+        margin-left: calc((100% - (100vw - 48px)) / 2);
+      }
+
+      .additional-work .gallery {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        column-gap: 5.2vw;
+        row-gap: 32px;
+        padding-inline: 1.6vw;
       }
     }
 
@@ -290,15 +320,44 @@ nav {
       color: white;
     }
 
+    .nav-row {
+      display: contents;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      nav .nav-row {
+        display: flex;
+        gap: 8px;
+        max-width: 100%;
+      }
+
+      nav .nav-row a {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+
   </style>
 </head>
 <h3>Cròniques d'una Jubilada Neurodivergent</h3>
 <nav>
+  <div class="nav-row">
   <a href="index.html">Blog</a>
   <a href="tattoo.html">Tattoo</a>
   <a href="art.html">Art</a>
+  </div>
+  <div class="nav-row">
   <a href="literatura.html">Literatura</a>
   <a href="blasting.html">Shit I'm Blasting</a>
+  </div>
 </nav>
 <body>
   <main>

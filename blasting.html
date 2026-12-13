@@ -206,6 +206,31 @@
       color: white;
     }
 
+    .nav-row {
+      display: contents;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      nav .nav-row {
+        display: flex;
+        gap: 8px;
+        max-width: 100%;
+      }
+
+      nav .nav-row a {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+
 
     .ascii-wrapper {
       display: flex;
@@ -270,6 +295,17 @@
       font-size: 20px;
     }
 
+    @media (max-width: 1366px) {
+      h2,
+      h4 {
+        text-align: left;
+      }
+
+      .columns > .text {
+        text-align: left;
+      }
+    }
+
     @media (max-width: 900px) {
       body {
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -313,6 +349,20 @@
       }
     }
 
+    @media (min-width: 601px) and (max-width: 900px) and (orientation: portrait) {
+      .columns {
+        grid-template-areas:
+          "decoracio"
+          "text";
+      }
+
+      .decoracio-stack {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        margin-top: 0;
+      }
+    }
+
     @media (max-width: 600px) {
       body {
         padding: 16px;
@@ -324,7 +374,41 @@
       }
 
       h2 {
-        font-size: 21.528px;
+        font-size: 26.91px;
+      }
+
+      h4 {
+        font-size: 18.73px;
+      }
+
+      h6 {
+        text-align: left;
+      }
+
+      .columns {
+        position: relative;
+        grid-template-areas:
+          "decoracio"
+          "text";
+        padding-top: 42px;
+      }
+
+      .dropdown-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin-bottom: 0;
+      }
+
+      .decoracio-stack {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 0;
+        gap: 24px;
+      }
+
+      .decoracio {
+        width: 72.25%;
+        max-width: 254.32px;
       }
 
       .quote-columns {
@@ -393,11 +477,15 @@
 
 <body>
   <nav>
+    <div class="nav-row">
     <a href="index.html">Blog</a>
     <a href="tattoo.html">Tattoo</a>
     <a href="art.html">Art</a>
+    </div>
+    <div class="nav-row">
     <a href="literatura.html">Literatura</a>
     <a href="blasting.html">Shit I'm Blasting</a>
+    </div>
   </nav>
   <h1>Shit I'm Blasting</h1>
   <h6>In this section I rant about music. Every month I choose an album, and every week a song, all based on what I'm listening at the time. Kind of a music diary. 

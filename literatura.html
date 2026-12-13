@@ -215,6 +215,31 @@
       color: white;
     }
 
+    .nav-row {
+      display: contents;
+    }
+
+    @media (max-width: 500px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      nav .nav-row {
+        display: flex;
+        gap: 8px;
+        max-width: 100%;
+      }
+
+      nav .nav-row a {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+
 
     .dropdown-container {
       display: flex;
@@ -325,6 +350,53 @@
       }
     }
 
+    @media (min-width: 501px) and (max-width: 900px) and (orientation: portrait) {
+      nav {
+        margin-bottom: 12px;
+      }
+
+      .columns {
+        grid-template-columns: minmax(0, 0.3fr) minmax(0, 1fr);
+        grid-template-areas:
+          "decoracio decoracio"
+          "mosaic text";
+        gap: 12px;
+      }
+
+      .decoracio {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap: 24px;
+        margin-top: 0;
+        padding-left: 0;
+        padding-right: 38px;
+      }
+
+      .decoracio > img:first-of-type {
+        width: 44.81568%;
+        max-width: 352.1232px;
+        height: auto;
+        margin: 0;
+        flex: 0 0 44.81568%;
+        align-self: stretch;
+        object-fit: contain;
+      }
+
+      .decoracio-copy {
+        flex: 1;
+        transform: translateY(-18px);
+      }
+
+      .decoracio-copy h5 {
+        font-size: 12.495px;
+      }
+
+      .mosaic {
+        margin: 0;
+      }
+    }
+
     @media (max-width: 500px) {
       body {
         padding: 16px;
@@ -354,6 +426,8 @@
 
       .columns > .text {
         font-size: 85%;
+        line-height: 1.5;
+        text-align: left;
       }
 
       #subject6 img {
@@ -395,11 +469,15 @@
 
 <body>
   <nav>
+  <div class="nav-row">
     <a href="index.html">Blog</a>
     <a href="tattoo.html">Tattoo</a>
     <a href="art.html">Art</a>
+  </div>
+  <div class="nav-row">
     <a href="literatura.html">Literatura</a>
     <a href="blasting.html">Shit I'm Blasting</a>
+  </div>
   </nav>
 
   <main class="columns">

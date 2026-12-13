@@ -93,6 +93,31 @@
       color: white;
     }
 
+    .nav-row {
+      display: contents;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      nav .nav-row {
+        display: flex;
+        gap: 8px;
+        max-width: 100%;
+      }
+
+      nav .nav-row a {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+
     /* ASCII Layout Styles */
     .ascii-wrapper {
       display: flex;
@@ -116,6 +141,29 @@
     .ascii-small2 {
       font-size: 8px;
       text-align: left;
+    }
+
+    @media (max-width: 1366px) {
+      .pc-reading-break {
+        display: none;
+      }
+
+      .text {
+        container-type: inline-size;
+      }
+
+      .ascii-wrapper {
+        gap: min(20px, 2.3cqi);
+      }
+
+      .ascii-art {
+        font-size: min(12px, 1.38cqi);
+      }
+
+      .ascii-small,
+      .ascii-small2 {
+        font-size: min(8px, 0.92cqi);
+      }
     }
 
     .dropdown-container {
@@ -252,6 +300,24 @@
       }
     }
 
+    @media (min-width: 601px) and (max-width: 1366px) {
+      h1 {
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 601px) and (max-width: 1366px) {
+      .ascii-wrapper {
+        transform: translateX(-10.4%);
+      }
+    }
+
+    @media (min-width: 901px) and (max-width: 1366px) and (orientation: landscape) {
+      .columns {
+        grid-template-columns: minmax(0, 1.77fr) minmax(0, 1fr);
+      }
+    }
+
     @media (max-width: 600px) {
       body {
         padding: 16px;
@@ -288,11 +354,36 @@
       }
 
       h2 {
-        font-size: 20px;
+        font-size: 25.3px;
       }
+
       .ascii-wrapper {
         flex-direction: column;
         align-items: flex-start;
+        gap: 20px;
+      }
+
+      .ascii-art {
+        font-size: min(12px, 3.76cqi);
+      }
+
+      .ascii-small {
+        font-size: min(8px, 2.32cqi);
+      }
+
+      .ascii-small2 {
+        font-size: min(8px, 4.8cqi);
+      }
+    }
+
+    @media (max-width: 600px) and (orientation: landscape) {
+      h1 {
+        text-align: left;
+      }
+
+      .ascii-wrapper {
+        align-items: center;
+        transform: translateX(-4.4cqi);
       }
     }
   </style>
@@ -306,15 +397,19 @@
       <h1>Cròniques d'una Jubilada Neurodivergent</h1>
 
       <nav>
+        <div class="nav-row">
         <a href="index.html">Blog</a>
         <a href="tattoo.html">Tattoo</a>
         <a href="art.html">Art</a>
+        </div>
+        <div class="nav-row">
         <a href="literatura.html">Literatura</a>
         <a href="blasting.html">Shit I'm Blasting</a>
+        </div>
       </nav>
 
       <h2>
-        Tinc 21 anys, molta mala hòstia i una curiositat inútil finançada per autisme,<br>
+        Tinc 21 anys, molta mala hòstia i una curiositat inútil finançada per autisme,<br class="pc-reading-break">
         altes capacitats i tda.<br>
         M'agraden els cefalòpodes, Pink Floyd, Lenin i els bolets.
       </h2>
