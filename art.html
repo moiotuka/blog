@@ -97,13 +97,23 @@
     }
 
     @media (min-width: 701px) and (pointer: coarse) and (hover: none) {
+      .additional-work {
+        width: calc(100vw - 48px);
+        margin-left: calc((100% - (100vw - 48px)) / 2);
+      }
+
       .additional-work .gallery {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 32px;
       }
 
       .additional-work .gallery img {
-        transform: scale(1.15);
+        width: 115%;
+        margin-left: -7.5%;
+      }
+
+      .additional-work .gallery figcaption {
+        margin-top: 8px;
       }
     }
 
