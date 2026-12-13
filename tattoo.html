@@ -154,6 +154,27 @@
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       }
 
+      #lightbox {
+        position: fixed;
+        inset: 0;
+        width: calc(100vw - 24px);
+        max-width: calc(100vw - 24px);
+        max-height: calc(100vh - 24px);
+        margin: auto;
+        padding: 48px 40px;
+      }
+
+      #lightbox[open] {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #lightbox img {
+        max-width: calc(100vw - 104px);
+        max-height: calc(100vh - 120px);
+      }
+
       main {
         grid-template-columns: 1fr;
       }

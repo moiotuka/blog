@@ -96,6 +96,17 @@
       gap: 12px;
     }
 
+    @media (min-width: 701px) and (max-width: 1024px) {
+      .additional-work .gallery {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 32px;
+      }
+
+      .additional-work .gallery img {
+        transform: scale(1.15);
+      }
+    }
+
     #lightbox {
       max-width: 90vw;
       max-height: 90vh;
@@ -141,16 +152,15 @@
         width: calc(100vw - 32px);
         margin-left: calc((100% - (100vw - 32px)) / 2);
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 68px;
-        row-gap: 68px;
-      }
-
-      main > .gallery figcaption {
-        margin-top: 38px;
+        gap: 10px;
       }
 
       .gallery {
         gap: 10px;
+      }
+
+      .gallery figcaption {
+        font-size: 0.81rem;
       }
 
       .additional-work {
