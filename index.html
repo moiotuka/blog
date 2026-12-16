@@ -28,6 +28,7 @@
     h1 {
       font-size: 50px;
       font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      margin-bottom: 0.3em;
     }
 
     h2 {
@@ -73,7 +74,7 @@
 
     nav {
       display: flex;
-      gap: 12px;
+      gap: 9.18px;
       flex-wrap: wrap;
       margin-bottom: 24px;
     }
@@ -81,7 +82,8 @@
     nav a {
       display: inline-block;
       padding: 6px 10px;
-      border-radius: 4px;
+      border: 2px solid #4974be;
+      border-radius: 6px;
       background-color: #fffd8a;
       color: #233d6b;
       font-size: 20px;
@@ -102,12 +104,12 @@
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        gap: 8px;
+        gap: 6.12px;
       }
 
       nav .nav-row {
         display: flex;
-        gap: 8px;
+        gap: 6.12px;
         max-width: 100%;
       }
 
@@ -118,7 +120,6 @@
       }
     }
 
-    /* ASCII Layout Styles */
     .ascii-wrapper {
       display: flex;
       align-items: flex-end;
@@ -172,13 +173,94 @@
       margin-bottom: 10px;
     }
 
+
+
+    .signup-container {
+      max-width: 364px;
+      margin: 25px 0 13px;
+      padding: 6px 11px 10px;
+      border: 2px solid #4974be;
+      border-radius: 6px;
+      background-color:  #fffd8ab9;
+      color: #233d6b;
+      font-size: 68%;
+      text-align: center;
+    }
+
+    .signup-container h2 {
+      grid-column: 1;
+      grid-row: 1;
+      margin: 0;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .signup-form {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: end;
+      gap: 3.5px 6px;
+    }
+
+    .signup-form label {
+      grid-column: 1;
+      grid-row: 2;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .signup-form input[type="email"] {
+      min-width: 0;
+      grid-column: 1;
+      grid-row: 3;
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #233d6b;
+      border-radius: 4px;
+      font: inherit;
+    }
+
+    .signup-form input[type="email"]::placeholder {
+      font-style: italic;
+      opacity: 0.8;
+    }
+
+    .signup-form button {
+      grid-column: 2;
+      grid-row: 3;
+      padding: 6px 8px;
+      border: 1px solid #4974be;
+      border-radius: 6px;
+      background-color: #fffd8a;
+      color: #233d6b;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .signup-form button:disabled {
+      cursor: wait;
+      opacity: 0.7;
+    }
+
+    .signup-message {
+      grid-column: 1 / -1;
+      margin: 3px 0 0;
+    }
+
+    .signup-message:empty {
+      display: none;
+    }
+
+
+
+    
     .jump-menu {
       padding: 5px;
       font-size: 16px;
-      border-radius: 4px;
+      border-radius: 6px;
       background-color: #fffd8a;
       color: #233d6b;
-      border: 1px solid #233d6b;
+      border: 2px solid #4974be;
       cursor: pointer;
     }
 
@@ -386,6 +468,59 @@
         transform: translateX(-4.4cqi);
       }
     }
+
+    @media (max-width: 600px) {
+      .signup-container {
+        font-size: 88.4%;
+      }
+
+      .signup-container h2 {
+        font-size: 16.9px;
+      }
+    }
+
+    @media (min-width: 601px) and (max-width: 1366px) and (orientation: landscape) {
+      .signup-container {
+        font-size: 74.8%;
+      }
+
+      .signup-container h2 {
+        font-size: 14.3px;
+      }
+    }
+
+    @media (min-width: 601px) and (max-width: 1366px) and (orientation: portrait) {
+      .signup-container {
+        font-size: 81.6%;
+      }
+
+      .signup-container h2 {
+        font-size: 15.6px;
+      }
+    }
+
+    @media (max-width: 1366px) and (orientation: portrait) {
+      .signup-form {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .signup-container h2,
+      .signup-form label,
+      .signup-form input[type="email"],
+      .signup-form button,
+      .signup-message {
+        grid-column: 1;
+      }
+
+      .signup-form button {
+        grid-row: 4;
+        justify-self: center;
+      }
+
+      .signup-message {
+        grid-row: 5;
+      }
+    }
   </style>
 </head>
 
@@ -394,7 +529,7 @@
 
   <div class="columns">
     <section class="text">
-      <h1>Cròniques d'una Jubilada Neurodivergent</h1>
+      <h1><em>Cròniques d'una Jubilada Neurodivergent</em></h1>
 
       <nav>
         <div class="nav-row">
@@ -502,6 +637,28 @@
         </pre>
 
       </div>
+
+      <section class="signup-container" aria-labelledby="signup-heading">
+        <form id="signup-form" class="signup-form">
+          <h2 id="signup-heading">&starf;  Rep un missatge si penjo coses!  &starf;<br> &starf;  Get a message when I post!  &starf;</h2>
+          <label for="signup-email">Només bona merda / Only cool stuff</label>
+          <input
+            id="signup-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="ur_mom@lolmail.com"
+            required
+          >
+          <button type="submit">Dóna-li!</button>
+          <p id="signup-message" class="signup-message" role="status" aria-live="polite"></p>
+
+          <div hidden aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+        </form>
+      </section>
 
       <div class="dropdown-container">
         <select class="jump-menu" onchange="location = this.value;">
@@ -885,6 +1042,51 @@ Digues-me un sol dret aconseguit pels treballadors de forma pacífica. Digues-me
       if (event.key === "ArrowLeft") showImage(currentIndex - 1);
       if (event.key === "ArrowRight") showImage(currentIndex + 1);
     });
+
+
+
+
+    const signupForm = document.querySelector("#signup-form");
+    const signupMessage = document.querySelector("#signup-message");
+
+    signupForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (signupForm.elements.website.value) return;
+
+      const button = signupForm.querySelector("button");
+      button.disabled = true;
+      signupMessage.textContent = "Submitting...";
+
+      try {
+        const response = await fetch(
+          "https://xeyawedwbrlsylyhnffe.supabase.co",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "apikey": "sb_publishable_qPtlD5mI1r6CpdR6e0ru9w_Tg7QQZ02"
+            },
+            body: JSON.stringify({
+              email: signupForm.elements.email.value.trim()
+            })
+          }
+        );
+
+        if (!response.ok) throw new Error("Signup failed");
+
+        signupMessage.textContent = "Nice!";
+        signupForm.reset();
+      } catch (error) {
+        signupMessage.textContent = "Ups!! Please try again.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+
+
+    
   </script>
 </body>
 </html>
