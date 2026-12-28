@@ -52,6 +52,31 @@
       margin-bottom: 30px;
     }
 
+    #subjectA {
+      background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;
+    }
+     #subjectB {
+      background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;
+    }
+     #subjectC {
+      background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;
+    }
+     #subjectD {
+      background-color: #f3f2b688;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      padding: 19px;
+      margin-bottom: 30px;
+    }
+
     #subject2 {
         background-color: #f3f2b688;
       font-family:Verdana, Geneva, Tahoma, sans-serif;
@@ -193,6 +218,13 @@
       min-width: 0;
     }
 
+    .subject-a-columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
     nav {
       display: flex;
       gap: 9.18px;
@@ -302,6 +334,16 @@
       font-size: 20px;
     }
 
+    .star-divider {
+      overflow: hidden;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .star-divider br {
+      display: none;
+    }
+
     @media (max-width: 900px) {
       body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -322,6 +364,11 @@
       }
 
       #subject1,
+      #subjectA,
+      #subjectB,
+      #subjectC,
+      #subjectD,
+      #subjectE,
       #subject2,
       #subject3,
       #subject4,
@@ -461,6 +508,11 @@
         flex-direction: column;
         align-items: flex-start;
       }
+
+      .subject-a-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+      }
     }
   </style>
 </head>
@@ -486,19 +538,21 @@
         <div class="dropdown-container">
           <select class="jump-menu" onchange="location = this.value;">
             <option value="">Jump to article</option>
-            <option value="#subject1">(esp) Marzo de 2023</option> 
-            <option value="#subject2">(esp) A.R.</option>
-            <option value="#subject3">(esp) El Día Que Se Mueran Todos</option>
-            <option value="#subject10">(esp) La DGT y los holandeses</option>
-            <option value="#subject4">(esp) 27 Hombres</option>
-            <option value="#subject5">(cat) Si Pogués Ser Una Noia </option>
-            <option value="#subject6">(cat) La Collita</option>
-            <option value="#subject7">(cat) Morir De Peu</option>
-            <option value="#subject8">(esp) La Sombra de la Habitación (1/2)</option>
-            <option value="#subject9">(eng) A Morning Sea (2/2)</option>
-            <option value="#subject11">(cat) Barbàrie i Catifes</option>
-            <option value="#subject12">(cat) Flors i Fang</option>
-            <option value="#subject13">(esp) Fin.</option>
+            <option value="#subject1">Marzo de 2023</option> 
+            <option value="#subjectA">Ápex</option>
+            <option value="#subjectB">La Caja Negra</option>
+            <option value="#subject2">A.R.</option>
+            <option value="#subject3">El Día Que Se Mueran Todos</option>
+            <option value="#subject10">La DGT y los holandeses</option>
+            <option value="#subject4">27 Hombres</option>
+            <option value="#subject5">Si Pogués Ser Una Noia </option>
+            <option value="#subject6">La Collita</option>
+            <option value="#subject7">Morir De Peu</option>
+            <option value="#subject8">La Sombra de la Habitación (1/2)</option>
+            <option value="#subject9">A Morning Sea (2/2)</option>
+            <option value="#subject11">Barbàrie i Catifes</option>
+            <option value="#subject12">Flors i Fang</option>
+            <option value="#subject13">Fin.</option>
          </select>
         </div>
 
@@ -528,6 +582,216 @@ para acertar en la fe que merezco<br><br>
 la calma que me espera.</em></p>
 
         </div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+         <div id="subjectA">
+        <h4>Ápex</h4>
+        <div class="subject-a-columns">
+          <p>Las palabras no me sirven<br>
+para desatascar<br>
+el desagüe de mi boca,<br>
+estirar los cabellos<br><br>
+largos<br><br><br>
+enredados en mi úvula,<br>
+los trozos de yeso<br>
+de entre las amígdalas,<br>
+drenar el vómito<br>
+negro que me recubre el vientre,<br><br>
+los pulmones y el corazón.<br><br><br>
+<em>El halcón planea<br>
+planea observando<br>
+los prados y bosques<br>
+sobre los que desliza<br><br>
+su vientre plumado,<br><br><br>
+viendo el negativo que aparece<br>
+entre las sombras<br>
+de las hojas, las pulgas saltando<br>
+de hurón a zorro,<br>
+a jabalí, a vaca,<br><br>
+a perro.<br><br><br>
+Las corrientes silban rebanadas<br>
+por un pico de diamante opaco,<br>
+un sol cegador<br>
+desaparece brillando<br><br>
+en ojos de acero y enstatita.</em><br><br><br>
+Siento el asco dentro<br>
+que me devora los huesos<br><br>
+la carne.<br><br><br>
+Estoy harta de querer<br>
+y ser querida<br>
+y de no querer<br><br>
+y no ser querida.<br><br><br>
+Me encantaría agarrar<br>
+los cuarzos<br>
+hirvientes de mi estómago<br>
+con las yemas de los dedos<br>
+y empujarlos<br>
+a través de tu tráquea,<br><br>
+arrancar<br><br><br>
+las monedas roídas de cobre<br>
+del interior de tu calavera<br>
+y tragármelas<br><br>
+una a una.<br><br><br>
+Sabor metálico en mi lengua<br>
+para poder llenar mi tripa<br>
+y solo saber decir tu nombre.<br>
+Que tú<br>
+solo pudieses musitar<br><br>
+el mío.<br><br><br>
+<em>
+El halcón se posa<br>
+en un cable sujetado<br>
+por pinzas esbeltas<br>
+de encina muerta<br>
+y absorbe el calor momentáneo<br><br>
+de la tierra labrada.<br><br><br>
+</em>
+
+
+</p>
+          <p><em>
+Sus garras áridas sujetan<br>
+con elegancia inerte<br>
+un cuerpo<br>
+rígido de indiferencia;<br><br>
+se rasca.<br><br><br>
+
+Toma aire<br>
+húmedo por sus fosas nasales<br>
+y elabora,<br>
+inconsciente,<br>
+las mecánicas de su siguiente<br><br>
+salto al vacío.</em><br><br><br>
+
+No puedo vivir<br>
+en un mundo frío<br>
+donde tu sangre<br>
+no pueda ser<br><br>
+la mía,<br><br><br>
+mis montañas las tuyas,<br>
+nuestros pecados<br><br>
+intercambiables.<br><br><br>
+Quiero una casa<br>
+sin enemigos,<br>
+inmutablemente rígida<br><br>
+y estéril.<br><br><br>
+Madriguera<br>
+de paredes secas blanquecinas <br>
+impermeables<br>
+al paso del tiempo<br>
+y de fundación<br><br>
+divina<br><br><br>
+para repetir<br>
+siempre la misma frase<br>
+en ecos eónicos y ver<br>
+los protones de mi piel<br>
+rebotando infinitamente<br><br>
+de esquina a esquina.<br><br><br>
+<em>El halcón me mira.<br>
+A mí.<br>
+Me mira y ve<br>
+un ser vertical escondido<br><br>
+entre algodón y poliéster<br><br><br>
+que espera<br>
+en el borde de una carretera<br>
+a que sea la hora<br>
+de marcharse;<br>
+su cabeza se tuerce<br><br>
+y sus pupilas se contraen.<br><br><br>
+No siente<br>
+amor<br>
+ni pena<br>
+ni orgullo ni asco<br><br>
+porque es un halcón.<br><br><br>
+Él no sabe pronunciar<br>
+el adjetivo “inútil”<br>
+y no se fija en mis manos<br>
+porque yo<br><br>
+no soy almuerzo.<br><br><br></em>
+          </p>
+          <p3>27/12/2026</p3>
+        </div>
+        </div>
+      <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
+
+      <div id="subjectB">
+        <h4>La Caja Negra</h4>
+        <p>Después de treinta minutos y una hora y cuarenta y cinco minutos sentada, diez minutos de caminar, veintidós minutos de pie, treinta y cinco minutos de caminar, quince minutos de pie y dos horas 
+          y diez minutos otra vez sentada, llegué a la estación-caja-de-zapatos-horizontal para sentir el viento seco en la cara y el alma. Desde las ventanas había visto una tierra yerma y plana, muerta. 
+          Montecitos ásperos de una arena rojiza que, en el caso de que quisieras que aguantaran contra la brisa, no usarías ni para hacer castillos. Encima, torres fumadoras a modo de tubería celestial 
+          expirando los vapores de una comunidad de tres bares, seis pollos y un tercio de vaca por habitante censado.<br><br><br>
+Rodeando el edificio gris, bajé escaleras para después subir escaleras, giré a la izquierda. Apoyado en una farola y mirando en dirección contraria, lo reconocí rápidamente. Abrigado en cuero y expirando humo; Beato Froilán Lanero Villandangos Mártir, con dos pecas en la nariz, pelo de ébano y ventisca fría en el alma; miedo en las manos y violencia en los huesos: El luto en verbo.<br><br>
+Nos abrazamos enseñando los dientes y nos subimos al vehículo de mi derecha, ergonomía a esquinas de cafetera motorizada con ITV dudosa. En la radio, rock de los setenta nostálgico:<br><br>ㅤㅤ- Están romanticones en Rock FM; alguno debe estar con su tercer divorcio.<br><br>
+Aparcamos en un descampado de barro a desbordar. Vi en las caras de los peatones una sociedad estacionada en doble fila. Froilán Lanero Villandangos me llevaba por la calle de los estudiantes, donde los
+ bares ondeaban banderas sobre las vallas aluminadas delimitantes del cableado expuesto y los adoquines desperdigados. Bebimos el primer café que jamás habíamos tomado juntos y no callamos un segundo hasta 
+ que fue hora de marcharnos.<br><br>Pasamos por un supermercado lleno de hombres vestidos de encofrador descalzos que miraban callados los frigoríficos parpadeantes, donde compramos provisiones para 
+ los días que vendrían. Recogíamos a sus dos amigos, Calisto y Melibeo, y yo leía un cartel flotante en el lateral de la carretera anunciante del Ministerio de Bienestar y Saneamientos. 
+ Calisto era listo pero vago; jocoso y sus padres no le querían. Melibeo era obsesivo y rígido, pulcramente apuesto y niño de mamá.<br><br>
+ Llegamos a la casa y conocí a la gata, bonita y verde y verde y tonta. Nos sentamos en el sofá con unos vasos llenos de amaretto barato y cola o lambrusco oscuro. 
+ Al rato llegó un hombre parecido a un Alan Moore metido de <em>Ozempic</em> que entendió que a mí me gustaba dar apretones de manos. Melibeo le tiró las fichas de póker a Calisto y le
+ordenó que las colocara, a lo que fue respondido por alguna vulgaridad espetada y una obediencia desdeñada. Jugamos y bebimos y desplumé a Melibeo, que cuando se tiraba un farol anunciaba:<br><br>ㅤㅤ-¡Ojo, que estoy subiendo treinta y cinco más, por algo será, eh!<br><br>
+Calisto me pareció un payaso y luego le quise como a un hermano. Moore vencía la incomodidad de ser presente en un sitio con humanos con sorprendente facilidad. Después de hartarnos de las dobles parejas y las escaleras de color, 
+subí a la terraza para ver ese mundo exógeno a mis percepciones habituales:<br><br>
+ㅤㅤ-¿Es esa la piscina municipal?<br><br>
+ㅤㅤ-No, es la piscina de la comunidad. Eso de ahí es el castillo del pueblo, no sé de cuándo es ni de qué.-Me respondió Moore<br><br>
+ㅤㅤ-Y, ¿Es ese el tobogán municipal? ¿Y ese el parque eólico municipal?<br><br>
+Bajábamos las escaleras y escuché ya los gritos de Calisto y las carcajadas de los demás. Decía que un hombre había comprado en el supermercado un litro de vino tinto y una botella de aceite para bebé. Decía “Francisco animal de la sabana”.<br><br>
+Recogimos y mi anfitrión se quejó porque le ayudé. Calisto y Melibeo se despidieron y salieron borrachos y enamorados dando voces por la puerta trasera. Sonó el timbre y entró San Pedro vestido de negro. Me alegré de verle, nos dimos dos besos y charlamos un momento. Se le veía bien. Y yo me alegraba. Me pidió más tarde un diseño de una parca cadavérica para su brazo.<br><br>
+Salimos de la casita y nos montamos en el coche, aparcamos y caminamos por la llovizna hacia el bar asfixiante: alcohol y fútbol y gritos y futbolín. Buscábamos con los ojos al que faltaba, sin resultado. Nos sentamos en una mesa empotrada contra la pared opuesta a la barra. Me presentaron al primer apóstol, 
+Felipe, que llevaba casi un año sin meterse nada por la nariz y no sabía qué regalarle a su novia por Navidades. Ella era alta y bella y les dijo verdades sin reparo.<br><br>
+Se levantaban para pedir algo para beber cuando se desviaron para hablar con alguien dos mesas más allá de la nuestra. Se dirigieron hacia la barra y la figura se sentó delante de mí. 
+Se alzó una mano blanca y klimtesca:<br><br>ㅤㅤ-Máximo Demian Rodríguez Martínez.<br><br>
+Me dijo que estaba cansado de hablar de política con <em>esos imbéciles de ahí</em>. Yo miraba esa fachada enigmáticamente femenina para un hombre, hermosamente masculina para una mujer, 
+y él fijó esos pozos de negro en los míos para mostrarme miseria, miseria y miseria y luz que desvelaba. Era un antílope de siete patas y costillas de fuego.<br><br>
+Se sentaron con nuestras bebidas, mi cerveza con limón recordándome recelosa que ya no estaba en casa. Froilán Lanero Villandangos en la esquina opuesta de Demian, atados por un cordón
+ umbilical de azufre y betún. Cada uno el Abel Sánchez del otro, cada otro el Max Estrella del uno, mellizos campeones del hambre. Tristezas que caminaran gelificadas en cartílagos de horror.<br><br>
+ Bebimos y fumamos cigarros y volvimos a beber. Felipe y su pareja se despidieron y nos marchamos hacia el centro. Beato, Máximo, Moore y yo caminábamos riendo por encima de calles construidas sobre ríos,
+  resistiendo el viento de fuerza imparable, hasta llegar a una plaza pequeña de paredes de piedra donde esculturas ecuestres defendían las puertas de un edificio neoclásico. 
+  Nos adentramos a los parasoles rellenos de mesas de jóvenes y no tan jóvenes gastando el sueldo en desinhibición; un chaval con pintas de madrileño, amigo de Demian, se presentó con un apellido que 
+  significaba <em>hermoso</em> en vasco aún y no ser vasco ni ser madrileño y dijo:<br><br>
+ㅤㅤ-¿Sabéis por qué las cajas negras de los aviones son naranjas? -silencio-. No sé, yo me pensaba que eran cajas.<br><br>
+Nadie se rio. Un niño sentado en el suelo miraba fijamente el punto donde antes se había alzado una torre ebria de decadencia y seguimos avanzando en dirección a los grupos de gusanos retorciéndose 
+por las calles angostas de basura desperdigada. Me fijé en las mujeres, tan guapas que me creí febril, relucientes y encasilladas. Jaulas de <em>gloss</em> y laca. Los hombres, derechos, prepotentes en sus 
+grilletes de piel negra, palizas y sangría. Pensaba para mis adentros: <em>¿Qué les meten aquí en el agua?</em>, cuando vi una librería correctamente apodada <em>Luces de Bohemia</em> que habitaba el ambiente esperpéntico, 
+paralela al <em>Café Restaurante Marrakech</em>.<br><br>
+Llegamos a un bar, delante de la entrada y garabateadas con rotulador palabras que leían <em>AMA LA FIESTA ODIA AL FASCISMO</em>; 
+solo estaba permitido acceder con la gorra del revés. Decorado con fotos de cine <em>western</em> y salas cerradas por barrotes, su gente se amontonaba para pedir la copa estrella. 
+Froilán Lanero Villandangos me pasó un vaso de chupito previamente rellenado por un líquido azul, procedente de un vaso de tubo cubierto por un vasito de plástico rajado, y soda de una lata negra y roja. 
+Tapó mi vaso con algo de plástico y me instruyó para que le diera un golpe fuerte contra el mármol.<br><br>
+ㅤㅤ-¿Qué es esto?-pregunté yo gritando por encima de la mala música.<br><br>
+ㅤㅤ-Un <em>Machacao</em>.<br><br>
+ㅤㅤ-¿Qué lleva?<br><br>
+ㅤㅤ-Tú bebe y calla.<br><br>
+Repetimos el ritual hasta terminar el contenido del vaso de tubo y seguido pedimos copas para todos. Me robaron el abrigo con la cajetilla de tabaco y su último cigarro dentro.<br><br>
+Salimos a fumar por enésima vez y, mientras hablaban de ir al <em>Desastre</em>, otro antro, un hombre que se creía un personaje de Camilo José Cela nos informó de que era una fantástica decisión. 
+Quince segundos pasaron y lo escuché atentamente, esforzándose por vocalizar la frase:<br><br>
+ㅤㅤ-Esa era la primera vez que me metía farlopa, ¡y se me empalmó qué flipas!<br><br>
+Y así se aprobó la decisión de largarnos de ahí. Serpenteamos a los juerguistas ensañados en arrancarse las muelas y lanzarlas por las rejillas de las alcantarillas hasta llegar
+ a una cola infinita unas calles más allá. Yo me quejé de estar cansada; Lanero Villandangos compartió mi opinión y decidió que necesitábamos más fiesta.<br><br>
+Esperábamos fumando y apareció una chica de pelo liso rojo y nariz afilada, que se saludaba con todos menos con Max Demian Rodríguez Martínez, quien miraba al suelo sentado en
+ el bordillo de una ferretería con los ojos tapados por la gorra. Entendí que era su Beatriz serpentina por lo poco que me habían contado anteriormente sobre ella. 
+Se levantó Demian, intercambiaron un diálogo algo ácido y, ante la larga cola perezosa, nos dirigimos a casa de Beatriz, que no vivía lejos y tenía una botella de vino en la nevera.<br><br>
+Compramos unas cervezas en un restaurante abierto ante cuya puerta había estado aparcado un coche de policía segundos antes y llegamos a un portal por calles de suciedad viscosa y piedra fría.
+ Subimos por unas escaleras hasta un primer piso y entramos a un pasillo que olía a pintura hasta llegar a un sofá. La anfitriona se disculpó por el desorden explicando su mudanza al nuevo piso, y respondí 
+ algo amable para después el vasco, que no era vasco ni madrileño, protestar:<br><br>
+ㅤㅤ-¡Hombre claro que tiene potencial, si ahora mismo esto es una putísima mierda!<br><br>
+Fumamos y yo sentía la locura empapando la piel desde dentro, feliz de estar fuera del viento cruel y los locales de música desnivelada. Hablaba con Max Demian y me lamenté por querer volver a esa 
+tierra que no era mía aun antes de marcharme, ahora instigada por no una, sino dos entidades que me llegaban a la médula y a los que quería más de lo que debería. Su hemisferio derecho, apasionado por 
+reducir a cenizas al izquierdo, dos almas raídas que creían merecer todo dolor que pudieran acumular y más, insatisfechos en la levedad de su penitencia. Aterrados por el abandono para después ser los primeros 
+en traicionarse a sí mismos, revolucionarios sofocados sin necesidad de gas lacrimógeno; cocaína y desengaño, puñaladas y vergüenza. Eran
+pecados expugnados injustamente en sus carnes infantiles. Eran el baile del asco y el hastío.
+Me recordó, habiendo yo olvidado y sin él saberlo, lo que sentí la primera vez que conocí a Froilán Mártir.<br><br>
+Él se quedaba a dormir en casa de Beatriz y el vasco, que no era un vasco ni un madrileño, contaba por decimosegunda vez:<br><br>
+ㅤㅤ-¿Sabes por qué las cajas negras de los aviones son naranjas?<br><br>
+Y se reía señalando lo gracioso que era ese chiste. Estábamos todos cansados y me despedí de él, de Beatriz, y de Max, a quien le dije algo bonito y me contestó recíproco.<br><br>
+Beato Froilán Lanero condujo, evitando los puntos calientes, hasta llegar a su casa ubicada en la calle San Juan. Dormimos un total de algunos instantes y se despertó soñando que me hablaba de minerales y excavaciones; 
+salió de casa y volvió con un café de la Casa del Diablo con leche de soja para mí. Le dejé el último centímetro de mi cigarro en el cenicero, viejas costumbres que mueren nuevas.<br><br>
+Salíamos en dirección a la estación y los caminantes octogenarios me miraban tan, tan mal que me sentía en casa; se me iban los últimos decibelios de la voz ronca en el humo del tabaco, el suelo brillaba y me
+ temblaban los ojos mientras la chimenea de mi cabeza me drenaba de humo negro. Nos abrazamos y deseamos suerte y yo subí al carruaje.<br><br><br>
+Después de dos horas sentada, diez minutos andando y veintidós de pie, volví a estar en la tierra de asfalto picado; chinos mirando escaparates y alemanes evadiendo impuestos. 
+Me tomé un café en un banco mientras me preparaba para cuarenta minutos de espera y dos horas y quince minutos de estar sentada hasta llegar y subir al coche doce minutos más.<br><br><br>
+</p>
+<p3>22/12/2026</p3>
+      </div>
       <p>ㅤㅤ°☆•°⋆ꁗ｡*:･ •°⭒˚.⋆.⋰˚☆ .｡⋆୨୧˚ ⁺˚˚⁺✩⋆⁎⁺˳ ౨ৎ˚⟡⭒˚.⋆.˖ ࣪✦༠ °◞✭˚୭ ˚.༉‧₊.˚⋆.ೃ࿔*𓂃⋆ꁗ｡*:･˖₊⊹・:✧ .୧ ₊˚.༄✦。~𓍊₊˚✧⋆｡˚⋆｡˚⁺˚ ˚⁺✩⋆⭒˚｡⋆.*ೃ✧⋆.✩˚｡⋆ <br></p>
 
          <div id="subject2">
@@ -1019,6 +1283,12 @@ silenci, benestar per sempre</em></h5>
     </div>
   </main>
   <script>
+    document.querySelectorAll(".text p").forEach(paragraph => {
+      if (paragraph.textContent.includes("°☆•°⋆ꁗ｡*:･")) {
+        paragraph.classList.add("star-divider");
+      }
+    });
+
     const mobileMosaic = document.querySelector(".mosaic");
     const articleColumn = document.querySelector(".columns > .text");
     const lastArticle = articleColumn.querySelector("#subject13");

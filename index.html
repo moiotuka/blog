@@ -59,7 +59,7 @@
 
     .columns {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 700px);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 595px);
       gap: 24px;
       align-items: start;
       max-width: none;
@@ -359,6 +359,7 @@
 
     .star-line {
       font-size: 20px;
+      text-align: left;
     }
 
     @media (max-width: 900px) {
@@ -392,16 +393,43 @@
       }
     }
 
-    @media (min-width: 601px) and (max-width: 1366px) {
+    @media (min-width: 601px) and (max-width: 900px) {
       .ascii-wrapper {
         transform: translateX(-10.4%);
       }
     }
 
-    @media (min-width: 901px) and (max-width: 1366px) and (orientation: landscape) {
+    @media (min-width: 901px) {
       .columns {
-        grid-template-columns: minmax(0, 1.77fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 2.01fr) minmax(0, 1fr);
       }
+
+      h1 {
+        text-align: left;
+      }
+
+      .text {
+        container-type: inline-size;
+      }
+
+      .ascii-wrapper {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.2cqi;
+      }
+
+      .ascii-art {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+        font-size: 1.04cqi;
+      }
+
+      .ascii-small,
+      .ascii-small2 {
+        font-size: 0.7cqi;
+      }
+
     }
 
     @media (max-width: 600px) {
@@ -1047,6 +1075,67 @@ Digues-me un sol dret aconseguit pels treballadors de forma pacífica. Digues-me
       if (event.key === "ArrowRight") showImage(currentIndex + 1);
     });
 
+    const starLine = document.querySelector(".star-line");
+    let previousStarLineWidth = -1;
+
+    function hideIncompleteStarRow() {
+      const width = starLine.clientWidth;
+      if (width === previousStarLineWidth) return;
+      previousStarLineWidth = width;
+
+      starLine.style.height = "";
+      starLine.style.overflow = "";
+
+      const textNode = starLine.firstChild;
+      if (!textNode || textNode.nodeType !== Node.TEXT_NODE) return;
+
+      const range = document.createRange();
+      const rowTops = new Set();
+      let lastStarRect;
+
+      for (let index = 0; index < textNode.length; index += 1) {
+        const character = textNode.data[index];
+        if (character !== "\u2606" && character !== "\u2605") continue;
+
+        range.setStart(textNode, index);
+        range.setEnd(textNode, index + 1);
+        lastStarRect = range.getBoundingClientRect();
+        rowTops.add(Math.round(lastStarRect.top));
+      }
+
+      if (rowTops.size < 2 || !lastStarRect) return;
+
+      const measurement = document.createElement("span");
+      const font = getComputedStyle(starLine).font;
+      Object.assign(measurement.style, {
+        position: "fixed",
+        left: "-10000px",
+        visibility: "hidden",
+        whiteSpace: "pre",
+        font
+      });
+      measurement.textContent = " ☆";
+      document.body.append(measurement);
+      const outlineStarWidth = measurement.getBoundingClientRect().width;
+      measurement.textContent = " ★";
+      const filledStarWidth = measurement.getBoundingClientRect().width;
+      measurement.remove();
+
+      const lineEnd = starLine.getBoundingClientRect().left + starLine.clientWidth;
+      const remainingWidth = lineEnd - lastStarRect.right;
+
+      if (remainingWidth >= Math.min(outlineStarWidth, filledStarWidth)) {
+        starLine.style.height = `${lastStarRect.top - starLine.getBoundingClientRect().top}px`;
+        starLine.style.overflow = "hidden";
+      }
+    }
+
+    hideIncompleteStarRow();
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(hideIncompleteStarRow).observe(starLine);
+    } else {
+      window.addEventListener("resize", hideIncompleteStarRow);
+    }
 
 
 
